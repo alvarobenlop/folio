@@ -1,14 +1,15 @@
-# Documento de entrega
+# Folio: documento del proyecto
 
-Todo lo necesario para entender Folio, arrancarlo y probarlo. Son unos 15 minutos la primera vez.
-
-## Qué es
-
-**Folio es un CRM jurídico con inteligencia artificial para despachos españoles.** Reúne en un solo sitio clientes, expedientes, documentos, plazos procesales, agenda, tareas, comunicaciones y facturación, con un portal para el cliente y un asistente que responde sobre los datos del despacho.
+**Folio es un CRM jurídico con inteligencia artificial para despachos españoles.** Reúne en un solo sitio clientes, expedientes, documentos, plazos procesales, agenda, comunicaciones y facturación, con un portal para el cliente y un asistente que responde con los datos del despacho.
 
 Es una prueba técnica. Todas las personas, empresas y asuntos son inventados.
 
-### Qué problema resuelve
+- **Para verlo funcionando:** [cómo arrancarlo](#arrancar), [usuarios](#usuarios-de-prueba) y [qué probar](#qué-probar).
+- **Para entenderlo:** siga leyendo.
+
+![Pantalla de inicio con los próximos plazos y lo que espera decisión](capturas/entrega-inicio.png)
+
+## Qué problema resuelve
 
 | Necesidad del despacho | Cómo la cubre |
 |---|---|
@@ -19,17 +20,69 @@ Es una prueba técnica. Todas las personas, empresas y asuntos son inventados.
 | Informar al cliente | Un portal donde solo ve lo que el despacho comparte |
 | Usar IA sin perder el control | La IA propone y una persona confirma. Nunca envía ni modifica nada sola |
 
-### Cómo está hecho
+## Qué incluye
+
+| Apartado | Para qué sirve |
+|---|---|
+| Clientes | Ficha completa, contactos, potenciales clientes y conflictos de intereses |
+| Expedientes | Partes, juzgado, equipo, bitácora, documentos, plazos y economía de cada asunto |
+| Plazos procesales | Cálculo razonado, notificaciones judiciales y avisos |
+| Agenda y tareas | Citas, responsables, prioridades y vencimientos |
+| Documentos | Versiones, lectura de escaneados, plantillas y permisos por documento |
+| Comunicaciones | Conversaciones por cliente y expediente |
+| Facturación | Presupuestos, hojas de encargo, provisiones, facturas y cobros |
+| Informes | Actividad, facturación, rentabilidad por expediente y por profesional, en PDF y CSV |
+| Asistente de IA | Preguntas, borradores, resúmenes y propuestas de acción |
+| Automatizaciones | Reglas del tipo «cuando pase esto, crea aquello» |
+| Portal del cliente | Asuntos, documentos, facturas, citas y mensajes |
+| Administración | Usuarios, papeles, auditoría, importación, exportación y papelera |
+
+### El expediente, centro del trabajo
+
+Todo lo de un asunto está en una sola ficha, con su historial.
+
+![Ficha de un expediente](capturas/entrega-expediente.png)
+
+### Plazos que se explican
+
+Folio no da solo una fecha: enseña cada paso del cálculo, el artículo que aplica, los días que no cuentan y lo que conviene comprobar.
+
+![Cálculo de un plazo paso a paso](capturas/entrega-plazo.png)
+
+### Un asistente que cita sus fuentes
+
+Cada respuesta sobre un documento lleva la página de la que sale. Solo usa lo que la persona que pregunta tiene permiso para ver.
+
+![Respuesta del asistente con sus fuentes](capturas/entrega-asistente.png)
+
+### El portal del cliente
+
+![Portal del cliente](capturas/entrega-portal.png)
+
+## Cómo está hecho
 
 | Capa | Tecnología |
 |---|---|
 | Servidor | Java 21 y Spring Boot 4 |
 | Interfaz | React 19 y TypeScript |
-| Datos | PostgreSQL 17, con cada despacho aislado en la propia base |
-| IA | Modo local sin coste, o Claude, OpenAI u [Ollama en el propio equipo](AI.md#un-modelo-gratuito-en-su-propio-equipo) |
+| Datos | PostgreSQL 17 |
+| IA | Modo local sin coste, o un modelo externo o [propio con Ollama](AI.md#un-modelo-gratuito-en-su-propio-equipo) |
 | Despliegue | Docker, con almacén de documentos S3, antivirus y HTTPS |
 
-Más detalle en [ARCHITECTURE.md](ARCHITECTURE.md) y en las [decisiones tomadas](DECISIONS.md).
+Es una sola aplicación dividida en módulos, más fácil de instalar y mantener que varios servicios. El detalle está en [ARCHITECTURE.md](ARCHITECTURE.md) y el porqué de cada elección, en [DECISIONS.md](DECISIONS.md).
+
+### Las tres decisiones que lo definen
+
+1. **Cada despacho está aislado en la propia base de datos.** Aunque el programa tuviera un error, PostgreSQL no entrega filas de otro despacho.
+2. **La IA nunca escribe directamente.** Cada cambio es una propuesta que muestra todos sus datos y espera confirmación. Un documento con órdenes ocultas no puede ejecutar nada.
+3. **Todo deja rastro.** La auditoría registra quién hizo qué, y la aplicación no tiene permiso para borrarla.
+
+### Seguridad
+
+- Documentos cifrados y revisados por el antivirus en la versión con Docker.
+- Segundo factor, bloqueo tras varios intentos y cierre de sesiones a distancia.
+- Permisos comprobados siempre en el servidor, por papel y por expediente.
+- Nombres e identificadores sustituidos antes de enviar un texto a una IA externa.
 
 ## Arrancar
 
@@ -115,7 +168,7 @@ Entre como **Diego** salvo que se indique otra cosa.
 
 Para una presentación hay un [guion de 20 minutos](DEMO.md). El uso diario está en la [guía de uso](USER_GUIDE.md).
 
-## Resultados de las pruebas
+## Cómo se ha probado
 
 | Prueba | Resultado |
 |---|---|
@@ -131,22 +184,6 @@ Para una presentación hay un [guion de 20 minutos](DEMO.md). El uso diario est�
 
 El detalle está en los informes de [pruebas](TEST_REPORT.md), [seguridad](SECURITY_REPORT.md) y [estrés](STRESS_REPORT.md).
 
-## Qué falta
-
-**Está listo como prueba técnica y demostración, no para trabajar con clientes reales.**
-
-| Pendiente | Por qué |
-|---|---|
-| Probar Claude y OpenAI en la nube | Requieren una clave de pago. Con un modelo propio en Ollama sí funciona |
-| WhatsApp | Requiere una cuenta de empresa de Meta. Faltan plantillas y adjuntos |
-| Gmail, Outlook, Drive y recibir correo | Sin hacer. Hoy solo envía |
-| LexNET | No hay conexión directa: se importa el archivo descargado |
-| Firma electrónica | Simulada, y la pantalla lo dice |
-| VeriFactu | No se cumple todavía. Hace falta para facturar de verdad |
-| Revisión externa | Prueba de intrusión, revisión de un procesalista y evaluación de protección de datos |
-
-El estado de cada apartado, con su evidencia, está en la [lista de entrega](RELEASE_CHECKLIST.md).
-
 ## Si algo falla
 
 | Problema | Solución |
@@ -157,3 +194,7 @@ El estado de cada apartado, con su evidencia, está en la [lista de entrega](REL
 | Tras cinco contraseñas erróneas no deja entrar | Espere 15 minutos: es el bloqueo de seguridad |
 | Los plazos de ejemplo han vencido | Los datos se crean con la fecha del primer arranque. Pare Folio, borre `backend/data` y arranque de nuevo |
 | Docker se queda parado al arrancar | Dele más memoria en Settings › Resources |
+
+## Más documentación
+
+[Guía de uso](USER_GUIDE.md) · [Guion de demostración](DEMO.md) · [Arquitectura](ARCHITECTURE.md) · [Base de datos](DATABASE.md) · [API](API.md) · [Inteligencia artificial](AI.md) · [Herramientas MCP](MCP.md) · [Docker](DOCKER_REPORT.md)

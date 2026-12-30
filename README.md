@@ -4,7 +4,7 @@ Gestión jurídica para despachos españoles: clientes, expedientes, documentos,
 
 Es una prueba técnica. Los datos incluidos son ficticios. No está certificada ni declara cumplir VeriFactu, el ENS ni ninguna otra norma.
 
-**¿Va a evaluar el proyecto?** Empiece por el [documento de entrega](docs/ENTREGA.md): contexto, usuarios de prueba y qué comprobar.
+**¿Va a evaluar el proyecto?** Empiece por el [documento del proyecto](docs/ENTREGA.md): qué es, capturas, usuarios de prueba y qué probar.
 
 ## Arrancar en local
 
@@ -166,4 +166,4 @@ Probado con PostgreSQL 17.12, dos roles sin privilegios de superusuario y la bas
 
 ## Documentación
 
-[Documento de entrega](docs/ENTREGA.md) · [Auditoría inicial](docs/PROJECT_AUDIT.md) · [Arquitectura](docs/ARCHITECTURE.md) · [Base de datos](docs/DATABASE.md) · [API](docs/API.md) · [IA y MCP](docs/AI.md) · [Herramientas MCP](docs/MCP.md) · [Protección de datos](docs/PRIVACY.md) · [Decisiones](docs/DECISIONS.md) · [Plan de pruebas](docs/TEST_PLAN.md) · [Informe de pruebas](docs/TEST_REPORT.md) · [Recorrido completo](docs/E2E_FINAL_REPORT.md) · [Interfaz](docs/UI_REVIEW.md) · [Rendimiento](docs/PERFORMANCE_REPORT.md) · [Estrés en Docker](docs/STRESS_REPORT.md) · [Seguridad](docs/SECURITY_REPORT.md) · [Docker](docs/DOCKER_REPORT.md) · [Copias](docs/BACKUP_RESTORE_REPORT.md) · [Plazos y normativa](docs/LEGAL_COMPLIANCE_REPORT.md) · [Lista de entrega](docs/RELEASE_CHECKLIST.md) · [Guion de la demostración](docs/DEMO.md) · [Guía de uso](docs/USER_GUIDE.md) · [Hoja de ruta](docs/ROADMAP.md) · [Cambios de esta entrega](docs/reports/CAMBIOS.md)
+[Documento del proyecto](docs/ENTREGA.md) · [Auditoría inicial](docs/PROJECT_AUDIT.md) · [Arquitectura](docs/ARCHITECTURE.md) · [Base de datos](docs/DATABASE.md) · [API](docs/API.md) · [IA y MCP](docs/AI.md) · [Herramientas MCP](docs/MCP.md) · [Protección de datos](docs/PRIVACY.md) · [Decisiones](docs/DECISIONS.md) · [Plan de pruebas](docs/TEST_PLAN.md) · [Informe de pruebas](docs/TEST_REPORT.md) · [Recorrido completo](docs/E2E_FINAL_REPORT.md) · [Interfaz](docs/UI_REVIEW.md) · [Rendimiento](docs/PERFORMANCE_REPORT.md) · [Estrés en Docker](docs/STRESS_REPORT.md) · [Seguridad](docs/SECURITY_REPORT.md) · [Docker](docs/DOCKER_REPORT.md) · [Copias](docs/BACKUP_RESTORE_REPORT.md) · [Plazos y normativa](docs/LEGAL_COMPLIANCE_REPORT.md) · [Lista de entrega](docs/RELEASE_CHECKLIST.md) · [Guion de la demostración](docs/DEMO.md) · [Guía de uso](docs/USER_GUIDE.md) · [Hoja de ruta](docs/ROADMAP.md) · [Cambios de esta entrega](docs/reports/CAMBIOS.md)
