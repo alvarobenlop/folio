@@ -24,7 +24,7 @@ Estado a 30 de diciembre de 2026. «Evidencia» indica dónde comprobarlo.
 |---|---|---|
 | Compilación | COMPLETADO | [TEST_REPORT](TEST_REPORT.md#contrato-estilo-y-tipos) |
 | Pruebas automáticas | COMPLETADO | 173 de servidor, 25 de interfaz y 50 de navegador, todas superadas. Las de navegador, también contra los contenedores y por HTTPS, con las 49 que había entonces |
-| Integración continua | PENDIENTE de publicar en GitHub | [Flujo](../.github/workflows/ci.yml) preparado. Sus pasos de servidor y de contenedores se han ejecutado a mano en Linux; falta verlo funcionar en GitHub |
+| Integración continua | COMPLETADO | [GitHub Actions](../.github/workflows/ci.yml) superó las pruebas de servidor, la interfaz y el arranque de los contenedores el 30 de diciembre de 2026 |
 | Migraciones, desde cero y como actualización | COMPLETADO | [TEST_REPORT](TEST_REPORT.md#migraciones) |
 | Instalación limpia con el README | COMPLETADO | Copia de los archivos del repositorio en una carpeta vacía, con las dependencias ya descargadas en el equipo: instalación y paquete en 19 segundos |
 | Paquete `.jar` con un PostgreSQL limpio y dos roles | COMPLETADO | El de esa copia limpia: arranca en 6 s, migra y supera 14 de 14 comprobaciones. Tras reiniciar la base y la aplicación, los datos siguen. PostgreSQL 17.12, instalado aparte |
