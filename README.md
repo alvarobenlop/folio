@@ -1,10 +1,27 @@
+![Folio, CRM jurídico con inteligencia artificial para despachos](docs/capturas/portada.png)
+
 # Folio
 
-Gestión jurídica para despachos españoles: clientes, expedientes, documentos, plazos procesales, agenda, tareas, comunicaciones, facturación, portal del cliente y un asistente de IA que propone y nunca ejecuta sin confirmación. Es multidespacho: cada despacho está aislado en la propia base de datos.
+[![Comprobaciones](https://github.com/alvarobenlop/folio/actions/workflows/ci.yml/badge.svg)](https://github.com/alvarobenlop/folio/actions/workflows/ci.yml)
 
-Es una prueba técnica. Los datos incluidos son ficticios. No está certificada ni declara cumplir VeriFactu, el ENS ni ninguna otra norma.
+**CRM jurídico con inteligencia artificial para despachos españoles.** Reúne clientes, expedientes, documentos, plazos procesales, agenda, comunicaciones y facturación, con un portal para el cliente y un asistente que propone y nunca ejecuta sin confirmación. Cada despacho está aislado en la propia base de datos.
 
-**¿Va a evaluar el proyecto?** Empiece por el [documento del proyecto](docs/ENTREGA.md): qué es, capturas, usuarios de prueba y qué probar.
+| Si quiere | Vaya a |
+|---|---|
+| Conocer el proyecto y probarlo | [Documento del proyecto](docs/ENTREGA.md), también [en PDF](docs/Folio-documento-de-entrega.pdf) |
+| Arrancarlo | [En local](#arrancar-en-local) o [con Docker](#con-docker) |
+| Entender cómo está hecho | [Arquitectura](docs/ARCHITECTURE.md) y [decisiones](docs/DECISIONS.md) |
+| Ver las pruebas | [Informe de pruebas](docs/TEST_REPORT.md), [seguridad](docs/SECURITY_REPORT.md) y [estrés](docs/STRESS_REPORT.md) |
+
+**Tecnología:** Java 21, Spring Boot 4, React 19, TypeScript, PostgreSQL 17 y Docker.
+
+Es una prueba técnica con datos ficticios. No está certificada ni declara cumplir VeriFactu, el ENS ni ninguna otra norma.
+
+| Expediente | Cálculo de un plazo |
+|---|---|
+| ![Ficha de un expediente](docs/capturas/entrega-expediente.png) | ![Cálculo de un plazo paso a paso](docs/capturas/entrega-plazo.png) |
+| **Asistente de IA** | **Portal del cliente** |
+| ![Respuesta del asistente con sus fuentes](docs/capturas/entrega-asistente.png) | ![Portal del cliente](docs/capturas/entrega-portal.png) |
 
 ## Arrancar en local
 
@@ -166,4 +183,12 @@ Probado con PostgreSQL 17.12, dos roles sin privilegios de superusuario y la bas
 
 ## Documentación
 
-[Documento del proyecto](docs/ENTREGA.md) · [Auditoría inicial](docs/PROJECT_AUDIT.md) · [Arquitectura](docs/ARCHITECTURE.md) · [Base de datos](docs/DATABASE.md) · [API](docs/API.md) · [IA y MCP](docs/AI.md) · [Herramientas MCP](docs/MCP.md) · [Protección de datos](docs/PRIVACY.md) · [Decisiones](docs/DECISIONS.md) · [Plan de pruebas](docs/TEST_PLAN.md) · [Informe de pruebas](docs/TEST_REPORT.md) · [Recorrido completo](docs/E2E_FINAL_REPORT.md) · [Interfaz](docs/UI_REVIEW.md) · [Rendimiento](docs/PERFORMANCE_REPORT.md) · [Estrés en Docker](docs/STRESS_REPORT.md) · [Seguridad](docs/SECURITY_REPORT.md) · [Docker](docs/DOCKER_REPORT.md) · [Copias](docs/BACKUP_RESTORE_REPORT.md) · [Plazos y normativa](docs/LEGAL_COMPLIANCE_REPORT.md) · [Lista de entrega](docs/RELEASE_CHECKLIST.md) · [Guion de la demostración](docs/DEMO.md) · [Guía de uso](docs/USER_GUIDE.md) · [Hoja de ruta](docs/ROADMAP.md) · [Cambios de esta entrega](docs/reports/CAMBIOS.md)
+| Tema | Documentos |
+|---|---|
+| Proyecto | [Documento del proyecto](docs/ENTREGA.md) · [Guía de uso](docs/USER_GUIDE.md) · [Guion de la demostración](docs/DEMO.md) |
+| Diseño | [Arquitectura](docs/ARCHITECTURE.md) · [Base de datos](docs/DATABASE.md) · [API](docs/API.md) · [Decisiones](docs/DECISIONS.md) · [Interfaz](docs/UI_REVIEW.md) |
+| Inteligencia artificial | [IA y MCP](docs/AI.md) · [Herramientas MCP](docs/MCP.md) |
+| Pruebas | [Plan](docs/TEST_PLAN.md) · [Informe](docs/TEST_REPORT.md) · [Recorrido completo](docs/E2E_FINAL_REPORT.md) · [Rendimiento](docs/PERFORMANCE_REPORT.md) · [Estrés en Docker](docs/STRESS_REPORT.md) |
+| Seguridad y normativa | [Seguridad](docs/SECURITY_REPORT.md) · [Protección de datos](docs/PRIVACY.md) · [Plazos y normativa](docs/LEGAL_COMPLIANCE_REPORT.md) |
+| Operación | [Docker](docs/DOCKER_REPORT.md) · [Copias](docs/BACKUP_RESTORE_REPORT.md) |
+| Seguimiento | [Lista de entrega](docs/RELEASE_CHECKLIST.md) · [Hoja de ruta](docs/ROADMAP.md) · [Auditoría inicial](docs/PROJECT_AUDIT.md) · [Cambios](docs/reports/CAMBIOS.md) |

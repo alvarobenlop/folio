@@ -1,11 +1,19 @@
+![Folio, CRM jurídico con inteligencia artificial para despachos](capturas/portada.png)
+
 # Folio: documento del proyecto
 
 **Folio es un CRM jurídico con inteligencia artificial para despachos españoles.** Reúne en un solo sitio clientes, expedientes, documentos, plazos procesales, agenda, comunicaciones y facturación, con un portal para el cliente y un asistente que responde con los datos del despacho.
 
 Es una prueba técnica. Todas las personas, empresas y asuntos son inventados.
 
-- **Para verlo funcionando:** [cómo arrancarlo](#arrancar), [usuarios](#usuarios-de-prueba) y [qué probar](#qué-probar).
-- **Para entenderlo:** siga leyendo.
+| Conocerlo | Probarlo |
+|---|---|
+| [Qué problema resuelve](#qué-problema-resuelve) | [Cómo arrancarlo](#arrancar) |
+| [Qué incluye](#qué-incluye) | [Usuarios de prueba](#usuarios-de-prueba) |
+| [Cómo está hecho](#cómo-está-hecho) | [Qué probar](#qué-probar) |
+| [Cómo se ha probado](#cómo-se-ha-probado) | [Si algo falla](#si-algo-falla) |
+
+[Descargar este documento en PDF, en versión resumida](Folio-documento-de-entrega.pdf)
 
 ![Pantalla de inicio con los próximos plazos y lo que espera decisión](capturas/entrega-inicio.png)
 
