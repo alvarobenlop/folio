@@ -1,0 +1,17 @@
+---- Global Information -------------------------------------------------------------|---Total---|-----OK----|----KO----
+> request count                                                                      |    36,344 |    36,344 |         -
+> min response time (ms)                                                             |         1 |         1 |         -
+> max response time (ms)                                                             |       184 |       184 |         -
+> mean response time (ms)                                                            |        19 |        19 |         -
+> response time std deviation (ms)                                                   |        23 |        23 |         -
+> response time 50th percentile (ms)                                                 |        10 |        10 |         -
+> response time 75th percentile (ms)                                                 |        26 |        26 |         -
+> response time 95th percentile (ms)                                                 |        56 |        56 |         -
+> response time 99th percentile (ms)                                                 |       124 |       124 |         -
+> mean throughput (rps)                                                              |     19.86 |     19.86 |         -
+---- Response Time Distribution ----------------------------------------------------------------------------------------
+> OK: t < 800 ms                                                                                         36,344   (100%)
+> OK: 800 ms <= t < 1200 ms                                                                                   0     (0%)
+> OK: t >= 1200 ms                                                                                            0     (0%)
+> KO                                                                                                          0     (0%)
+========================================================================================================================

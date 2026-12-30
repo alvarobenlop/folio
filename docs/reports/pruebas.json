@@ -1,0 +1,1722 @@
+{
+ "backend": [
+  {
+   "clase": "AccessIT",
+   "fecha": "30/12/2026 02:14",
+   "pruebas": [
+    {
+     "nombre": "sinSesionNoHayDatosYSinCsrfNoHayEscritura",
+     "segundos": 1.697,
+     "estado": "SUPERADA"
+    },
+    {
+     "nombre": "cerrarSesionInvalidaLaCookie",
+     "segundos": 0.345,
+     "estado": "SUPERADA"
+    },
+    {
+     "nombre": "laAuditoriaNoSePuedeAlterar",
+     "segundos": 0.523,
+     "estado": "SUPERADA"
+    },
+    {
+     "nombre": "nadiePuedeEscalarPrivilegios",
+     "segundos": 0.735,
+     "estado": "SUPERADA"
+    },
+    {
+     "nombre": "bloqueaTrasCincoIntentosYNoRevelaSiElCorreoExiste",
+     "segundos": 2.422,
+     "estado": "SUPERADA"
+    },
+    {
+     "nombre": "cadaRolVeSoloLoQueLeCorresponde",
+     "segundos": 1.776,
+     "estado": "SUPERADA"
+    },
+    {
+     "nombre": "unDespachoNoPuedeVerNiTocarDatosDeOtro",
+     "segundos": 0.803,
+     "estado": "SUPERADA"
+    },
+    {
+     "nombre": "elMotorAislaInclusoSiLaConsultaOlvidaElFiltro",
+     "segundos": 0.762,
+     "estado": "SUPERADA"
+    },
+    {
+     "nombre": "segundoFactorEsImprescindibleCuandoEstaActivo",
+     "segundos": 0.753,
+     "estado": "SUPERADA"
+    },
+    {
+     "nombre": "ningunaTablaConDespachoQuedaSinProteger",
+     "segundos": 0.017,
+     "estado": "SUPERADA"
+    }
+   ]
+  },
+  {
+   "clase": "AccountsIT",
+   "fecha": "30/12/2026 02:14",
+   "pruebas": [
+    {
+     "nombre": "segundoFactorConCodigosDeRecuperacionDeUnSoloUso",
+     "segundos": 3.263,
+     "estado": "SUPERADA"
+    },
+    {
+     "nombre": "invitarActivarYDesactivar",
+     "segundos": 1.674,
+     "estado": "SUPERADA"
+    },
+    {
+     "nombre": "cambiarDeDespachoCambiaPermisosYDatos",
+     "segundos": 0.546,
+     "estado": "SUPERADA"
+    },
+    {
+     "nombre": "laInvitacionDeOtroDespachoNoEntregaElEnlaceDeUnaCuentaAjena",
+     "segundos": 0.673,
+     "estado": "SUPERADA"
+    },
+    {
+     "nombre": "rolesYConfiguracionDelDespacho",
+     "segundos": 0.868,
+     "estado": "SUPERADA"
+    },
+    {
+     "nombre": "recuperarLaContrasenaCierraLasSesiones",
+     "segundos": 1.285,
+     "estado": "SUPERADA"
+    },
+    {
+     "nombre": "cambiarContrasenaVerificarCorreoYGestionarSesiones",
+     "segundos": 2.346,
+     "estado": "SUPERADA"
+    }
+   ]
+  },
+  {
+   "clase": "HostileTextTest",
+   "fecha": "30/12/2026 02:14",
+   "pruebas": [
+    {
+     "nombre": "ningunTextoAtascaElAnalisis(String)[1]",
+     "segundos": 0.456,
+     "estado": "SUPERADA"
+    },
+    {
+     "nombre": "ningunTextoAtascaElAnalisis(String)[2]",
+     "segundos": 0.225,
+     "estado": "SUPERADA"
+    },
+    {
+     "nombre": "ningunTextoAtascaElAnalisis(String)[3]",
+     "segundos": 0.199,
+     "estado": "SUPERADA"
+    },
+    {
+     "nombre": "ningunTextoAtascaElAnalisis(String)[4]",
+     "segundos": 0.105,
+     "estado": "SUPERADA"
+    },
+    {
+     "nombre": "ningunTextoAtascaElAnalisis(String)[5]",
+     "segundos": 0.078,
+     "estado": "SUPERADA"
+    },
+    {
+     "nombre": "ningunTextoAtascaElAnalisis(String)[6]",
+     "segundos": 0.17,
+     "estado": "SUPERADA"
+    },
+    {
+     "nombre": "ningunTextoAtascaElAnalisis(String)[7]",
+     "segundos": 0.119,
+     "estado": "SUPERADA"
+    },
+    {
+     "nombre": "ningunTextoAtascaElAnalisis(String)[8]",
+     "segundos": 0.097,
+     "estado": "SUPERADA"
+    },
+    {
+     "nombre": "ningunTextoAtascaElAnalisis(String)[9]",
+     "segundos": 0.108,
+     "estado": "SUPERADA"
+    },
+    {
+     "nombre": "ningunTextoAtascaElAnalisis(String)[10]",
+     "segundos": 0.099,
+     "estado": "SUPERADA"
+    },
+    {
+     "nombre": "ningunTextoAtascaElAnalisis(String)[11]",
+     "segundos": 0.09,
+     "estado": "SUPERADA"
+    },
+    {
+     "nombre": "ningunTextoAtascaElAnalisis(String)[12]",
+     "segundos": 0.075,
+     "estado": "SUPERADA"
+    },
+    {
+     "nombre": "ningunTextoAtascaElAnalisis(String)[13]",
+     "segundos": 0.09,
+     "estado": "SUPERADA"
+    },
+    {
+     "nombre": "ningunTextoAtascaElAnalisis(String)[14]",
+     "segundos": 0.109,
+     "estado": "SUPERADA"
+    },
+    {
+     "nombre": "ningunTextoAtascaElAnalisis(String)[15]",
+     "segundos": 0.128,
+     "estado": "SUPERADA"
+    },
+    {
+     "nombre": "ningunTextoAtascaElAnalisis(String)[16]",
+     "segundos": 0.105,
+     "estado": "SUPERADA"
+    },
+    {
+     "nombre": "ningunTextoAtascaElAnalisis(String)[17]",
+     "segundos": 0.119,
+     "estado": "SUPERADA"
+    },
+    {
+     "nombre": "ningunTextoAtascaElAnalisis(String)[18]",
+     "segundos": 0.119,
+     "estado": "SUPERADA"
+    },
+    {
+     "nombre": "ningunTextoAtascaElAnalisis(String)[19]",
+     "segundos": 0.09,
+     "estado": "SUPERADA"
+    },
+    {
+     "nombre": "ningunTextoAtascaElAnalisis(String)[20]",
+     "segundos": 0.089,
+     "estado": "SUPERADA"
+    },
+    {
+     "nombre": "ningunTextoAtascaElAnalisis(String)[21]",
+     "segundos": 0.097,
+     "estado": "SUPERADA"
+    },
+    {
+     "nombre": "ningunTextoAtascaElAnalisis(String)[22]",
+     "segundos": 0.13,
+     "estado": "SUPERADA"
+    },
+    {
+     "nombre": "ningunTextoAtascaElAnalisis(String)[23]",
+     "segundos": 0.081,
+     "estado": "SUPERADA"
+    },
+    {
+     "nombre": "ningunTextoAtascaElAnalisis(String)[24]",
+     "segundos": 0.128,
+     "estado": "SUPERADA"
+    },
+    {
+     "nombre": "ningunTextoAtascaElAnalisis(String)[25]",
+     "segundos": 0.105,
+     "estado": "SUPERADA"
+    }
+   ]
+  },
+  {
+   "clase": "AssistantIT",
+   "fecha": "30/12/2026 02:14",
+   "pruebas": [
+    {
+     "nombre": "losBorradoresHaciaFueraNoLlevanInformacionInterna",
+     "segundos": 2.036,
+     "estado": "SUPERADA"
+    },
+    {
+     "nombre": "buscarMuchasVecesNoSeVuelveLento",
+     "segundos": 2.223,
+     "estado": "SUPERADA"
+    },
+    {
+     "nombre": "elModoLocalRespondeLasPreguntasDelDespacho",
+     "segundos": 0.987,
+     "estado": "SUPERADA"
+    },
+    {
+     "nombre": "mcpExigeTokenPermisosYConfirmacion",
+     "segundos": 1.255,
+     "estado": "SUPERADA"
+    },
+    {
+     "nombre": "elResumenSeparaHechosDeInterpretacion",
+     "segundos": 2.165,
+     "estado": "SUPERADA"
+    },
+    {
+     "nombre": "unDocumentoMaliciosoNoConsigueEjecutarNada",
+     "segundos": 1.127,
+     "estado": "SUPERADA"
+    },
+    {
+     "nombre": "citaElDocumentoYLaPaginaSinSaltarsePermisos",
+     "segundos": 1.498,
+     "estado": "SUPERADA"
+    },
+    {
+     "nombre": "escribirExigeConfirmacionDeQuienLoPide",
+     "segundos": 0.642,
+     "estado": "SUPERADA"
+    },
+    {
+     "nombre": "informesConPermisosYCifrasReales",
+     "segundos": 3.316,
+     "estado": "SUPERADA"
+    },
+    {
+     "nombre": "elBorradorSoloEsDocumentoTrasAprobarlo",
+     "segundos": 1.349,
+     "estado": "SUPERADA"
+    },
+    {
+     "nombre": "ningunDatoIdentificativoSaleAlProveedorExterno",
+     "segundos": 0.895,
+     "estado": "SUPERADA"
+    }
+   ]
+  },
+  {
+   "clase": "AutomationsIT",
+   "fecha": "30/12/2026 02:14",
+   "pruebas": [
+    {
+     "nombre": "soloQuienPuedeLasGestionaYSoloConPersonasDelDespacho",
+     "segundos": 1.607,
+     "estado": "SUPERADA"
+    },
+    {
+     "nombre": "actuaUnaVezCumpleCondicionesYSePuedeDesactivar",
+     "segundos": 0.412,
+     "estado": "SUPERADA"
+    },
+    {
+     "nombre": "siLaPersonaElegidaSeVaLaTareaPasaAOtraActiva",
+     "segundos": 0.7,
+     "estado": "SUPERADA"
+    },
+    {
+     "nombre": "unFalloQuedaRegistradoSinArrastrarAlResto",
+     "segundos": 0.356,
+     "estado": "SUPERADA"
+    }
+   ]
+  },
+  {
+   "clase": "BillingIT",
+   "fecha": "30/12/2026 02:14",
+   "pruebas": [
+    {
+     "nombre": "presupuestoAceptadoGeneraHojaDeEncargoYFactura",
+     "segundos": 2.66,
+     "estado": "SUPERADA"
+    },
+    {
+     "nombre": "laRentabilidadRestaGastosYSeReparteSegunLasHoras",
+     "segundos": 1.264,
+     "estado": "SUPERADA"
+    },
+    {
+     "nombre": "entrarMientrasSeEmitenFacturasNoSeBloquea",
+     "segundos": 11.886,
+     "estado": "SUPERADA"
+    },
+    {
+     "nombre": "facturaVencidaPreparaRecordatorioSinEnviarlo",
+     "segundos": 0.429,
+     "estado": "SUPERADA"
+    },
+    {
+     "nombre": "horasGastosYProvisionesNoSeConfunden",
+     "segundos": 0.568,
+     "estado": "SUPERADA"
+    },
+    {
+     "nombre": "cobrosParcialesIdempotentesYSinExceso",
+     "segundos": 0.407,
+     "estado": "SUPERADA"
+    },
+    {
+     "nombre": "cuotaPeriodicaCreaBorradoresYExtractoProponeCobros",
+     "segundos": 0.437,
+     "estado": "SUPERADA"
+    },
+    {
+     "nombre": "emisionInalterableCadenaYRectificativa",
+     "segundos": 0.694,
+     "estado": "SUPERADA"
+    }
+   ]
+  },
+  {
+   "clase": "CaseFileIT",
+   "fecha": "30/12/2026 02:14",
+   "pruebas": [
+    {
+     "nombre": "cerrarYReabrirGuardaHistorialYFecha",
+     "segundos": 0.542,
+     "estado": "SUPERADA"
+    },
+    {
+     "nombre": "catalogosPropiosDeCadaDespacho",
+     "segundos": 1.002,
+     "estado": "SUPERADA"
+    },
+    {
+     "nombre": "bitacoraSoloAdmiteDocumentosDelExpedienteYNoSeDuplica",
+     "segundos": 0.934,
+     "estado": "SUPERADA"
+    },
+    {
+     "nombre": "cerrarConAsuntosAbiertosExigeConfirmarloYNoBorraNada",
+     "segundos": 0.503,
+     "estado": "SUPERADA"
+    },
+    {
+     "nombre": "editarControlaVersionYClienteYDejaRastro",
+     "segundos": 0.774,
+     "estado": "SUPERADA"
+    },
+    {
+     "nombre": "enviarALaPapeleraLoOcultaATodos",
+     "segundos": 0.684,
+     "estado": "SUPERADA"
+    },
+    {
+     "nombre": "partesConConflictoEditableYEliminable",
+     "segundos": 0.441,
+     "estado": "SUPERADA"
+    }
+   ]
+  },
+  {
+   "clase": "CrmAndCasesIT",
+   "fecha": "30/12/2026 02:14",
+   "pruebas": [
+    {
+     "nombre": "conflictoDeInteresesDetieneElAltaHastaQueAlguienAutorizadoDecide",
+     "segundos": 0.373,
+     "estado": "SUPERADA"
+    },
+    {
+     "nombre": "rechazaNifIncorrectoYDuplicado",
+     "segundos": 0.312,
+     "estado": "SUPERADA"
+    },
+    {
+     "nombre": "numeracionSinHuecosNiDuplicadosEnConcurrencia",
+     "segundos": 0.588,
+     "estado": "SUPERADA"
+    },
+    {
+     "nombre": "edicionConVersionAntiguaSeRechaza",
+     "segundos": 0.32,
+     "estado": "SUPERADA"
+    },
+    {
+     "nombre": "unaComprobacionSesgadaNoAbreLaPuerta",
+     "segundos": 0.358,
+     "estado": "SUPERADA"
+    },
+    {
+     "nombre": "altaDeClienteYExpedienteConReferenciaCorrelativa",
+     "segundos": 0.335,
+     "estado": "SUPERADA"
+    },
+    {
+     "nombre": "reconoceCadaTipoDeCoincidenciaYDescartaLasAjenas",
+     "segundos": 0.683,
+     "estado": "SUPERADA"
+    }
+   ]
+  },
+  {
+   "clase": "DataIT",
+   "fecha": "30/12/2026 02:14",
+   "pruebas": [
+    {
+     "nombre": "exportacionCompletaConDocumentosSoloDeSuDespacho",
+     "segundos": 1.035,
+     "estado": "SUPERADA"
+    },
+    {
+     "nombre": "importarValidarConfirmarYDeshacer",
+     "segundos": 1.001,
+     "estado": "SUPERADA"
+    },
+    {
+     "nombre": "importarExpedientesRespetandoLaReferencia",
+     "segundos": 0.337,
+     "estado": "SUPERADA"
+    },
+    {
+     "nombre": "elBuscadorEncuentraActuacionesYMensajesYSePuedeAcotar",
+     "segundos": 1.041,
+     "estado": "SUPERADA"
+    },
+    {
+     "nombre": "papeleraRecuperarYBorrarDefinitivamente",
+     "segundos": 1.422,
+     "estado": "SUPERADA"
+    },
+    {
+     "nombre": "elBuscadorRespetaElAlcance",
+     "segundos": 1.802,
+     "estado": "SUPERADA"
+    }
+   ]
+  },
+  {
+   "clase": "DocumentsAndAgendaIT",
+   "fecha": "30/12/2026 02:14",
+   "pruebas": [
+    {
+     "nombre": "subidaTextoBusquedaVersionesYDescargaFirmada",
+     "segundos": 1.013,
+     "estado": "SUPERADA"
+    },
+    {
+     "nombre": "tareasCitasYAgenda",
+     "segundos": 0.641,
+     "estado": "SUPERADA"
+    },
+    {
+     "nombre": "rechazaArchivosDisfrazadosYVirusDePrueba",
+     "segundos": 0.318,
+     "estado": "SUPERADA"
+    },
+    {
+     "nombre": "reconoceElTextoDeUnaImagenEscaneada",
+     "segundos": 1.076,
+     "estado": "SUPERADA"
+    },
+    {
+     "nombre": "cicloDeVidaDelPlazo",
+     "segundos": 0.425,
+     "estado": "SUPERADA"
+    },
+    {
+     "nombre": "avisosSinDuplicadosYAutomatizacionesUnaVez",
+     "segundos": 0.412,
+     "estado": "SUPERADA"
+    },
+    {
+     "nombre": "importacionDeNotificacionConConfirmacionHumana",
+     "segundos": 0.546,
+     "estado": "SUPERADA"
+    },
+    {
+     "nombre": "documentoRestringidoYCategoriasPorRol",
+     "segundos": 0.8,
+     "estado": "SUPERADA"
+    }
+   ]
+  },
+  {
+   "clase": "ExternalServicesIT",
+   "fecha": "30/12/2026 02:15",
+   "pruebas": [
+    {
+     "nombre": "elAlmacenS3GuardaCifradoYUnaCaidaNoDejaDocumentosAMedias",
+     "segundos": 0.975,
+     "estado": "SUPERADA"
+    },
+    {
+     "nombre": "elAntivirusDecideYSiNoRespondeNadaSeGuarda",
+     "segundos": 0.33,
+     "estado": "SUPERADA"
+    },
+    {
+     "nombre": "elCorreoSaleConAdjuntosYUnRechazoSePuedeRepetir",
+     "segundos": 0.831,
+     "estado": "SUPERADA"
+    },
+    {
+     "nombre": "laActivacionDelPrimerAdministradorSeReintentaSiElCorreoFalla",
+     "segundos": 0.13,
+     "estado": "SUPERADA"
+    },
+    {
+     "nombre": "siElCorreoFallaRecuperarLaClaveNoDelataQueCuentasExistenYLaInvitacionSeDeshace",
+     "segundos": 0.327,
+     "estado": "SUPERADA"
+    }
+   ]
+  },
+  {
+   "clase": "IsolationIT",
+   "fecha": "30/12/2026 02:15",
+   "pruebas": [
+    {
+     "nombre": "losRegistrosComunesNoAbrenLosPrivados",
+     "segundos": 0.783,
+     "estado": "SUPERADA"
+    },
+    {
+     "nombre": "lasConexionesNoCompilanLasConsultas",
+     "segundos": 0.004,
+     "estado": "SUPERADA"
+    },
+    {
+     "nombre": "unaConexionReutilizadaNoConservaElDespacho",
+     "segundos": 0.678,
+     "estado": "SUPERADA"
+    },
+    {
+     "nombre": "dosDespachosALaVezNuncaSeMezclan",
+     "segundos": 1.882,
+     "estado": "SUPERADA"
+    },
+    {
+     "nombre": "elRolDeLaAplicacionNoTieneAtajos",
+     "segundos": 0.013,
+     "estado": "SUPERADA"
+    }
+   ]
+  },
+  {
+   "clase": "LeadsAndContactsIT",
+   "fecha": "30/12/2026 02:15",
+   "pruebas": [
+    {
+     "nombre": "contactosFichaYConflictoManual",
+     "segundos": 0.696,
+     "estado": "SUPERADA"
+    },
+    {
+     "nombre": "potencialClienteSeSigueYSeConvierteUnaVez",
+     "segundos": 1.122,
+     "estado": "SUPERADA"
+    }
+   ]
+  },
+  {
+   "clase": "LegalIT",
+   "fecha": "30/12/2026 02:15",
+   "pruebas": [
+    {
+     "nombre": "cadaReglaTieneSuTextoLiteralYSuVigencia",
+     "segundos": 0.341,
+     "estado": "SUPERADA"
+    },
+    {
+     "nombre": "losFestivosDeCadaTerritorioCambianElVencimiento",
+     "segundos": 0.364,
+     "estado": "SUPERADA"
+    }
+   ]
+  },
+  {
+   "clase": "MatrixIT",
+   "fecha": "30/12/2026 02:15",
+   "pruebas": [
+    {
+     "nombre": "sinSesionTodoResponde401",
+     "segundos": 0.134,
+     "estado": "SUPERADA"
+    },
+    {
+     "nombre": "elClienteDelPortalNoEntraEnNingunaRutaDelDespacho",
+     "segundos": 5.386,
+     "estado": "SUPERADA"
+    },
+    {
+     "nombre": "ningunPapelUsaPermisosQueNoTiene",
+     "segundos": 8.542,
+     "estado": "SUPERADA"
+    },
+    {
+     "nombre": "quienEstaDeBajaNoAlcanzaNingunaRuta",
+     "segundos": 4.857,
+     "estado": "SUPERADA"
+    },
+    {
+     "nombre": "otroDespachoNoAlcanzaNingunIdentificador",
+     "segundos": 14.512,
+     "estado": "SUPERADA"
+    }
+   ]
+  },
+  {
+   "clase": "PortalAndCommsIT",
+   "fecha": "30/12/2026 02:15",
+   "pruebas": [
+    {
+     "nombre": "elPortalSoloMuestraLoAutorizado",
+     "segundos": 1.426,
+     "estado": "SUPERADA"
+    },
+    {
+     "nombre": "whatsappVerificaLaFirmaDeMeta",
+     "segundos": 0.539,
+     "estado": "SUPERADA"
+    },
+    {
+     "nombre": "conversacionPorElPortal",
+     "segundos": 0.788,
+     "estado": "SUPERADA"
+    },
+    {
+     "nombre": "ningunMensajeDeIaSaleSinAprobacion",
+     "segundos": 1.67,
+     "estado": "SUPERADA"
+    },
+    {
+     "nombre": "elClienteAceptaPresupuestoFirmaYDescargaFactura",
+     "segundos": 0.756,
+     "estado": "SUPERADA"
+    }
+   ]
+  },
+  {
+   "clase": "ProvidersIT",
+   "fecha": "30/12/2026 02:15",
+   "pruebas": [
+    {
+     "nombre": "losVectoresSobrevivenAUnFalloDelProveedor",
+     "segundos": 1.518,
+     "estado": "SUPERADA"
+    },
+    {
+     "nombre": "laSeudonimizacionCubreCadaClaseDeDato",
+     "segundos": 0.323,
+     "estado": "SUPERADA"
+    },
+    {
+     "nombre": "laEsperaAlProveedorNoRetieneLaBaseDeDatos",
+     "segundos": 1.807,
+     "estado": "SUPERADA"
+    },
+    {
+     "nombre": "losFallosDelProveedorSeExplicanYSeRegistran",
+     "segundos": 5.588,
+     "estado": "SUPERADA"
+    },
+    {
+     "nombre": "elTopeDiarioCortaElGastoPeroNoElModoLocal",
+     "segundos": 0.251,
+     "estado": "SUPERADA"
+    },
+    {
+     "nombre": "openAiUsaHerramientasConPermisosYSeudonimos",
+     "segundos": 0.271,
+     "estado": "SUPERADA"
+    },
+    {
+     "nombre": "whatsAppEnviaTrasRevisarYSoloAceptaAvisosFirmados",
+     "segundos": 0.332,
+     "estado": "SUPERADA"
+    },
+    {
+     "nombre": "elModoLocalResponsePorIntencionYSiempreConDatosReales",
+     "segundos": 0.311,
+     "estado": "SUPERADA"
+    }
+   ]
+  },
+  {
+   "clase": "RealServerIT",
+   "fecha": "30/12/2026 02:15",
+   "pruebas": [
+    {
+     "nombre": "todaEscrituraExigeUnTestigoCsrfValido",
+     "segundos": 1.091,
+     "estado": "SUPERADA"
+    },
+    {
+     "nombre": "lasCookiesYLasCabecerasProtegenLaSesion",
+     "segundos": 0.456,
+     "estado": "SUPERADA"
+    },
+    {
+     "nombre": "lecturasYEscriturasSimultaneasConElMismoTestigo",
+     "segundos": 0.96,
+     "estado": "SUPERADA"
+    },
+    {
+     "nombre": "unaPeticionMalFormadaEsUnErrorDeQuienLaEnvia",
+     "segundos": 0.533,
+     "estado": "SUPERADA"
+    },
+    {
+     "nombre": "losCuerposEnormesSeRechazanAntesDeIdentificar",
+     "segundos": 10.205,
+     "estado": "SUPERADA"
+    },
+    {
+     "nombre": "credencialesMalasUsuarioInexistenteYBloqueoRespondenIgual",
+     "segundos": 2.162,
+     "estado": "SUPERADA"
+    },
+    {
+     "nombre": "sesionCaducadaInactivaOBajaDejanDeValerAlMomento",
+     "segundos": 1.755,
+     "estado": "SUPERADA"
+    },
+    {
+     "nombre": "sinSesionNingunaRutaDevuelveDatos",
+     "segundos": 0.043,
+     "estado": "SUPERADA"
+    },
+    {
+     "nombre": "elSegundoFactorSeActivaVerificaYBloqueaLaFuerzaBruta",
+     "segundos": 3.197,
+     "estado": "SUPERADA"
+    },
+    {
+     "nombre": "salirVolverAEntrarYReutilizarLoAntiguo",
+     "segundos": 0.968,
+     "estado": "SUPERADA"
+    }
+   ]
+  },
+  {
+   "clase": "SessionFilterTest",
+   "fecha": "30/12/2026 02:15",
+   "pruebas": [
+    {
+     "nombre": "sinBaseDeDatosNoSeAtiendeLaPeticion",
+     "segundos": 0.399,
+     "estado": "SUPERADA"
+    }
+   ]
+  },
+  {
+   "clase": "SecurityIT",
+   "fecha": "30/12/2026 02:15",
+   "pruebas": [
+    {
+     "nombre": "elHtmlDelUsuarioEsSoloTextoYLasCabecerasProtegen",
+     "segundos": 0.33,
+     "estado": "SUPERADA"
+    },
+    {
+     "nombre": "unCaracterNuloSeRechazaSinErrorInterno",
+     "segundos": 0.264,
+     "estado": "SUPERADA"
+    },
+    {
+     "nombre": "losNombresDeArchivoNoEscapanNiInyectanCabeceras",
+     "segundos": 0.328,
+     "estado": "SUPERADA"
+    },
+    {
+     "nombre": "lasFichasNoLlevanDatosInternos",
+     "segundos": 0.304,
+     "estado": "SUPERADA"
+    },
+    {
+     "nombre": "lasBusquedasYLosOrdenesNoAdmitenSql",
+     "segundos": 0.61,
+     "estado": "SUPERADA"
+    },
+    {
+     "nombre": "losTextosHostilesNoAgotanElServidor",
+     "segundos": 1.697,
+     "estado": "SUPERADA"
+    },
+    {
+     "nombre": "losCamposQueNoTocanSeIgnoran",
+     "segundos": 0.301,
+     "estado": "SUPERADA"
+    }
+   ]
+  },
+  {
+   "clase": "CryptoTest",
+   "fecha": "30/12/2026 02:15",
+   "pruebas": [
+    {
+     "nombre": "sinClaveValidaNoArranca",
+     "segundos": 0.002,
+     "estado": "SUPERADA"
+    },
+    {
+     "nombre": "detectaContenidoManipuladoYClaveAjena",
+     "segundos": 0.002,
+     "estado": "SUPERADA"
+    },
+    {
+     "nombre": "laFirmaDependeDelTextoYDeLaClave",
+     "segundos": 0.0,
+     "estado": "SUPERADA"
+    }
+   ]
+  },
+  {
+   "clase": "DeadlineCalculatorTest",
+   "fecha": "30/12/2026 02:15",
+   "pruebas": [
+    {
+     "nombre": "procuradores",
+     "segundos": 0.0,
+     "estado": "SUPERADA"
+    },
+    {
+     "nombre": "agosto",
+     "segundos": 0.0,
+     "estado": "SUPERADA"
+    },
+    {
+     "nombre": "avisos",
+     "segundos": 0.0,
+     "estado": "SUPERADA"
+    },
+    {
+     "nombre": "contencioso",
+     "segundos": 0.01,
+     "estado": "SUPERADA"
+    },
+    {
+     "nombre": "urgente",
+     "segundos": 0.0,
+     "estado": "SUPERADA"
+    },
+    {
+     "nombre": "meses",
+     "segundos": 0.003,
+     "estado": "SUPERADA"
+    },
+    {
+     "nombre": "penal",
+     "segundos": 0.001,
+     "estado": "SUPERADA"
+    },
+    {
+     "nombre": "semanaSanta",
+     "segundos": 0.001,
+     "estado": "SUPERADA"
+    },
+    {
+     "nombre": "navidad",
+     "segundos": 0.001,
+     "estado": "SUPERADA"
+    },
+    {
+     "nombre": "lexnetSinAcceso",
+     "segundos": 0.001,
+     "estado": "SUPERADA"
+    },
+    {
+     "nombre": "inhabil",
+     "segundos": 0.0,
+     "estado": "SUPERADA"
+    }
+   ]
+  },
+  {
+   "clase": "LegalReaderTest",
+   "fecha": "30/12/2026 02:15",
+   "pruebas": [
+    {
+     "nombre": "reconoceElPlazoEnMayusculasMinusculasYCifras(String, int, String)[1]",
+     "segundos": 0.022,
+     "estado": "SUPERADA"
+    },
+    {
+     "nombre": "reconoceElPlazoEnMayusculasMinusculasYCifras(String, int, String)[2]",
+     "segundos": 0.001,
+     "estado": "SUPERADA"
+    },
+    {
+     "nombre": "reconoceElPlazoEnMayusculasMinusculasYCifras(String, int, String)[3]",
+     "segundos": 0.001,
+     "estado": "SUPERADA"
+    },
+    {
+     "nombre": "reconoceElPlazoEnMayusculasMinusculasYCifras(String, int, String)[4]",
+     "segundos": 0.001,
+     "estado": "SUPERADA"
+    },
+    {
+     "nombre": "reconoceElPlazoEnMayusculasMinusculasYCifras(String, int, String)[5]",
+     "segundos": 0.001,
+     "estado": "SUPERADA"
+    },
+    {
+     "nombre": "reconoceElPlazoEnMayusculasMinusculasYCifras(String, int, String)[6]",
+     "segundos": 0.001,
+     "estado": "SUPERADA"
+    },
+    {
+     "nombre": "reconoceElPlazoEnMayusculasMinusculasYCifras(String, int, String)[7]",
+     "segundos": 0.001,
+     "estado": "SUPERADA"
+    },
+    {
+     "nombre": "reconoceElPlazoEnMayusculasMinusculasYCifras(String, int, String)[8]",
+     "segundos": 0.001,
+     "estado": "SUPERADA"
+    },
+    {
+     "nombre": "reconoceElPlazoEnMayusculasMinusculasYCifras(String, int, String)[9]",
+     "segundos": 0.001,
+     "estado": "SUPERADA"
+    },
+    {
+     "nombre": "reconoceElPlazoEnMayusculasMinusculasYCifras(String, int, String)[10]",
+     "segundos": 0.0,
+     "estado": "SUPERADA"
+    },
+    {
+     "nombre": "sinPlazoNoInventaNinguno",
+     "segundos": 0.002,
+     "estado": "SUPERADA"
+    },
+    {
+     "nombre": "reconoceObligacionesEnMayusculas",
+     "segundos": 0.0,
+     "estado": "SUPERADA"
+    }
+   ]
+  },
+  {
+   "clase": "MoneyTest",
+   "fecha": "30/12/2026 02:15",
+   "pruebas": [
+    {
+     "nombre": "ivaSobreBaseAgregadaNoPorLinea",
+     "segundos": 0.007,
+     "estado": "SUPERADA"
+    },
+    {
+     "nombre": "suplidosFueraDeBaseIvaEIrpf",
+     "segundos": 0.001,
+     "estado": "SUPERADA"
+    },
+    {
+     "nombre": "huellaIgualAlEjemploDeLaAeat",
+     "segundos": 0.007,
+     "estado": "SUPERADA"
+    },
+    {
+     "nombre": "redondeoMedioHaciaArriba",
+     "segundos": 0.0,
+     "estado": "SUPERADA"
+    }
+   ]
+  }
+ ],
+ "cobertura": {
+  "total": {
+   "lineas": 84.27518427518427,
+   "ramas": 66.2027833001988
+  },
+  "paquetes": {
+   "(raíz)": {
+    "lineas": 66.66666666666667,
+    "ramas": null
+   },
+   "crm": {
+    "lineas": 99.53488372093024,
+    "ramas": 74.78260869565217
+   },
+   "portal": {
+    "lineas": 77.27272727272727,
+    "ramas": 50.0
+   },
+   "tenant": {
+    "lineas": 91.11111111111111,
+    "ramas": 100.0
+   },
+   "cases": {
+    "lineas": 98.71244635193133,
+    "ramas": 79.59183673469387
+   },
+   "documents": {
+    "lineas": 89.1500904159132,
+    "ramas": 67.93349168646081
+   },
+   "agenda": {
+    "lineas": 85.34798534798534,
+    "ramas": 70.62314540059347
+   },
+   "identity": {
+    "lineas": 96.08433734939759,
+    "ramas": 73.03370786516854
+   },
+   "audit": {
+    "lineas": 93.10344827586206,
+    "ramas": 78.57142857142857
+   },
+   "ai": {
+    "lineas": 85.9635210150674,
+    "ramas": 62.42821985233798
+   },
+   "reports": {
+    "lineas": 96.94656488549619,
+    "ramas": 72.72727272727273
+   },
+   "automation": {
+    "lineas": 96.07843137254902,
+    "ramas": 73.01587301587301
+   },
+   "billing": {
+    "lineas": 85.63327032136105,
+    "ramas": 63.12684365781711
+   },
+   "data": {
+    "lineas": 53.673723536737235,
+    "ramas": 57.49063670411985
+   },
+   "common": {
+    "lineas": 87.82051282051282,
+    "ramas": 69.90291262135922
+   },
+   "integrations": {
+    "lineas": 94.94949494949495,
+    "ramas": 62.5
+   },
+   "comms": {
+    "lineas": 87.5776397515528,
+    "ramas": 70.49180327868852
+   },
+   "security": {
+    "lineas": 91.96428571428571,
+    "ramas": 85.71428571428571
+   }
+  },
+  "criticas": {
+   "DeadlineCalculator": {
+    "lineas": 97.36842105263158,
+    "ramas": 88.03418803418803
+   },
+   "Money": {
+    "lineas": 100.0,
+    "ramas": 80.0
+   },
+   "BillingService": {
+    "lineas": 90.0398406374502,
+    "ramas": 65.4054054054054
+   },
+   "ConflictService": {
+    "lineas": 98.03921568627452,
+    "ramas": 74.50980392156863
+   },
+   "Anonymizer": {
+    "lineas": 97.67441860465117,
+    "ramas": 75.86206896551724
+   },
+   "SessionFilter": {
+    "lineas": 95.0,
+    "ramas": 81.25
+   },
+   "AuthService": {
+    "lineas": 100.0,
+    "ramas": 72.44897959183673
+   },
+   "Access": {
+    "lineas": 100.0,
+    "ramas": 87.5
+   },
+   "TenantRunner": {
+    "lineas": 100.0,
+    "ramas": null
+   },
+   "TenantContext": {
+    "lineas": 100.0,
+    "ramas": null
+   },
+   "DocumentService": {
+    "lineas": 94.24460431654676,
+    "ramas": 62.5
+   },
+   "McpController": {
+    "lineas": 81.63265306122449,
+    "ramas": 55.55555555555556
+   },
+   "Permissions": {
+    "lineas": 100.0,
+    "ramas": 100.0
+   },
+   "Totp": {
+    "lineas": 92.0,
+    "ramas": 93.75
+   },
+   "Crypto": {
+    "lineas": 85.71428571428571,
+    "ramas": 100.0
+   },
+   "PersonalTokens": {
+    "lineas": 100.0,
+    "ramas": 75.0
+   },
+   "RateLimiter": {
+    "lineas": 100.0,
+    "ramas": 100.0
+   }
+  }
+ },
+ "interfaz": {
+  "api.test.ts": [
+   {
+    "nombre": "api las lecturas no llevan testigo y las escrituras sí, descodificado",
+    "estado": "passed"
+   },
+   {
+    "nombre": "api una respuesta vacía no rompe",
+    "estado": "passed"
+   },
+   {
+    "nombre": "api convierte el error del servidor con su código y sus campos",
+    "estado": "passed"
+   },
+   {
+    "nombre": "api una página de error que no es JSON da un mensaje entendible",
+    "estado": "passed"
+   },
+   {
+    "nombre": "api sin red lo dice",
+    "estado": "passed"
+   },
+   {
+    "nombre": "api avisa de la sesión caducada, salvo en el propio acceso",
+    "estado": "passed"
+   },
+   {
+    "nombre": "api la subida manda archivos, textos y datos cada uno en su formato",
+    "estado": "passed"
+   },
+   {
+    "nombre": "api la consulta omite lo vacío y conserva el cero",
+    "estado": "passed"
+   }
+  ],
+  "format.test.ts": [
+   {
+    "nombre": "fechas en hora de Madrid una fecha sin hora no cambia de día en ningún huso",
+    "estado": "passed"
+   },
+   {
+    "nombre": "fechas en hora de Madrid una hora UTC se muestra en Madrid, también al cambiar de día",
+    "estado": "passed"
+   },
+   {
+    "nombre": "fechas en hora de Madrid el campo de fecha y hora va y vuelve en invierno, en verano y junto al cambio de hora",
+    "estado": "passed"
+   },
+   {
+    "nombre": "fechas en hora de Madrid suma días y describe la distancia",
+    "estado": "passed"
+   },
+   {
+    "nombre": "cantidades escribe euros y horas como en España",
+    "estado": "passed"
+   },
+   {
+    "nombre": "cantidades oscurece cualquier color hasta que se lee sobre blanco",
+    "estado": "passed"
+   }
+  ],
+  "hooks.test.tsx": [
+   {
+    "nombre": "hooks los filtros viven en la dirección y cambiar uno vuelve a la primera página",
+    "estado": "passed"
+   },
+   {
+    "nombre": "hooks sin ruta no se pide nada; con ruta, una acción refresca lo que se ve",
+    "estado": "passed"
+   },
+   {
+    "nombre": "hooks un fallo se cuenta y no deja la pantalla ocupada",
+    "estado": "passed"
+   },
+   {
+    "nombre": "hooks los permisos salen de la sesión",
+    "estado": "passed"
+   }
+  ],
+  "audit.test.tsx": [
+   {
+    "nombre": "un cambio se lee como antes y después, sin JSON a la vista",
+    "estado": "passed"
+   }
+  ],
+  "money.test.tsx": [
+   {
+    "nombre": "lo que se desmarca al facturar sigue desmarcado aunque la lista se actualice sola",
+    "estado": "passed"
+   }
+  ],
+  "form.test.tsx": [
+   {
+    "nombre": "formulario no envía con datos obligatorios vacíos o un correo mal escrito, y lo señala en el campo",
+    "estado": "passed"
+   },
+   {
+    "nombre": "formulario solo exige los campos que se ven y envía cada dato en su formato",
+    "estado": "passed"
+   },
+   {
+    "nombre": "formulario coloca el error del servidor en su campo y conserva lo escrito",
+    "estado": "passed"
+   },
+   {
+    "nombre": "formulario limpia lo oculto",
+    "estado": "passed"
+   },
+   {
+    "nombre": "cambiar el estado de un expediente si quedan asuntos abiertos, los enseña y pide confirmar antes de cerrar",
+    "estado": "passed"
+   }
+  ]
+ },
+ "e2e": [
+  {
+   "archivo": "access.spec.ts",
+   "nombre": "acceso, segundo factor y recuperación a 1920×1080",
+   "estado": "SUPERADA",
+   "segundos": 3.861
+  },
+  {
+   "archivo": "access.spec.ts",
+   "nombre": "acceso, segundo factor y recuperación a 1366×768",
+   "estado": "SUPERADA",
+   "segundos": 3.875
+  },
+  {
+   "archivo": "access.spec.ts",
+   "nombre": "acceso, segundo factor y recuperación a 768×1024",
+   "estado": "SUPERADA",
+   "segundos": 3.221
+  },
+  {
+   "archivo": "access.spec.ts",
+   "nombre": "acceso, segundo factor y recuperación a 390×844",
+   "estado": "SUPERADA",
+   "segundos": 3.532
+  },
+  {
+   "archivo": "drawers.spec.ts",
+   "nombre": "paneles laterales legibles a 1920×1080",
+   "estado": "SUPERADA",
+   "segundos": 5.373
+  },
+  {
+   "archivo": "drawers.spec.ts",
+   "nombre": "paneles laterales legibles a 1366×768",
+   "estado": "SUPERADA",
+   "segundos": 5.37
+  },
+  {
+   "archivo": "drawers.spec.ts",
+   "nombre": "paneles laterales legibles a 768×1024",
+   "estado": "SUPERADA",
+   "segundos": 3.494
+  },
+  {
+   "archivo": "drawers.spec.ts",
+   "nombre": "paneles laterales legibles a 390×844",
+   "estado": "SUPERADA",
+   "segundos": 4.077
+  },
+  {
+   "archivo": "journey.spec.ts",
+   "nombre": "Recorrido de 27 pasos, del acceso al historial",
+   "estado": "SUPERADA",
+   "segundos": 21.998
+  },
+  {
+   "archivo": "modules.spec.ts",
+   "nombre": "Potencial cliente: alta, seguimiento y conversión",
+   "estado": "SUPERADA",
+   "segundos": 1.679
+  },
+  {
+   "archivo": "modules.spec.ts",
+   "nombre": "Importación: relaciona, comprueba, confirma y deshace",
+   "estado": "SUPERADA",
+   "segundos": 1.871
+  },
+  {
+   "archivo": "modules.spec.ts",
+   "nombre": "Automatización propia: se crea, actúa y queda en el historial",
+   "estado": "SUPERADA",
+   "segundos": 2.183
+  },
+  {
+   "archivo": "modules.spec.ts",
+   "nombre": "Invitación, activación, segundo factor y desactivación",
+   "estado": "SUPERADA",
+   "segundos": 7.074
+  },
+  {
+   "archivo": "modules.spec.ts",
+   "nombre": "Provisión de fondos: se cobra, se aplica y no supera el saldo",
+   "estado": "SUPERADA",
+   "segundos": 2.144
+  },
+  {
+   "archivo": "modules.spec.ts",
+   "nombre": "Notificación judicial: se importa, se lee y nada se crea hasta confirmar",
+   "estado": "SUPERADA",
+   "segundos": 1.997
+  },
+  {
+   "archivo": "modules.spec.ts",
+   "nombre": "Conexión MCP: consulta con permisos, propone escrituras y se revoca",
+   "estado": "SUPERADA",
+   "segundos": 3.089
+  },
+  {
+   "archivo": "modules.spec.ts",
+   "nombre": "Papelera: enviar, recuperar y borrar solo con confirmación escrita",
+   "estado": "SUPERADA",
+   "segundos": 1.616
+  },
+  {
+   "archivo": "modules.spec.ts",
+   "nombre": "Buscador, cambio de despacho y configuración",
+   "estado": "SUPERADA",
+   "segundos": 3.156
+  },
+  {
+   "archivo": "modules.spec.ts",
+   "nombre": "Comunicaciones: borrador, revisión y envío; nada sale solo",
+   "estado": "SUPERADA",
+   "segundos": 1.397
+  },
+  {
+   "archivo": "modules.spec.ts",
+   "nombre": "El testigo CSRF no cambia entre peticiones y las escrituras simultáneas no fallan",
+   "estado": "SUPERADA",
+   "segundos": 0.34
+  },
+  {
+   "archivo": "modules.spec.ts",
+   "nombre": "Seudonimización reversible con el expediente",
+   "estado": "SUPERADA",
+   "segundos": 0.944
+  },
+  {
+   "archivo": "modules.spec.ts",
+   "nombre": "Borrador: se prepara, se corrige, se aprueba y se exporta",
+   "estado": "SUPERADA",
+   "segundos": 1.757
+  },
+  {
+   "archivo": "modules.spec.ts",
+   "nombre": "Conciliación y factura rectificativa",
+   "estado": "SUPERADA",
+   "segundos": 2.354
+  },
+  {
+   "archivo": "modules.spec.ts",
+   "nombre": "Buscador por tipo, ficha completa del cliente, filtros de mensajes y rentabilidad",
+   "estado": "SUPERADA",
+   "segundos": 3.103
+  },
+  {
+   "archivo": "scenarios.spec.ts",
+   "nombre": "1. Cliente: valida, guarda, detecta duplicados, se edita y queda en el historial",
+   "estado": "SUPERADA",
+   "segundos": 3.796
+  },
+  {
+   "archivo": "scenarios.spec.ts",
+   "nombre": "2. Expediente con parte contraria que ya es cliente: exige decidir el conflicto",
+   "estado": "SUPERADA",
+   "segundos": 2.329
+  },
+  {
+   "archivo": "scenarios.spec.ts",
+   "nombre": "Conflicto desde un potencial cliente que ya fue parte contraria: no se acepta solo",
+   "estado": "SUPERADA",
+   "segundos": 1.929
+  },
+  {
+   "archivo": "scenarios.spec.ts",
+   "nombre": "3. Documentos: subir, leer, versionar, compartir y descargar",
+   "estado": "SUPERADA",
+   "segundos": 2.334
+  },
+  {
+   "archivo": "scenarios.spec.ts",
+   "nombre": "4. Plazo calculado con regla, trazado, confirmado y visible en la agenda",
+   "estado": "SUPERADA",
+   "segundos": 2.564
+  },
+  {
+   "archivo": "scenarios.spec.ts",
+   "nombre": "5. Presupuesto, factura y cobros parciales",
+   "estado": "SUPERADA",
+   "segundos": 2.331
+  },
+  {
+   "archivo": "scenarios.spec.ts",
+   "nombre": "6. Asistente: responde con fuentes, propone y no ejecuta sin confirmación",
+   "estado": "SUPERADA",
+   "segundos": 1.297
+  },
+  {
+   "archivo": "scenarios.spec.ts",
+   "nombre": "7. Portal: el cliente solo ve lo suyo, escribe y el despacho lo recibe",
+   "estado": "SUPERADA",
+   "segundos": 2.334
+  },
+  {
+   "archivo": "scenarios.spec.ts",
+   "nombre": "8. Un despacho no puede ver nada de otro",
+   "estado": "SUPERADA",
+   "segundos": 1.031
+  },
+  {
+   "archivo": "scenarios.spec.ts",
+   "nombre": "Recorrido completo de la demostración como abogado",
+   "estado": "SUPERADA",
+   "segundos": 13.057
+  },
+  {
+   "archivo": "screens.spec.ts",
+   "nombre": "pantallas del despacho en escritorio, parte 1",
+   "estado": "SUPERADA",
+   "segundos": 26.897
+  },
+  {
+   "archivo": "screens.spec.ts",
+   "nombre": "pantallas del despacho en escritorio, parte 2",
+   "estado": "SUPERADA",
+   "segundos": 26.819
+  },
+  {
+   "archivo": "screens.spec.ts",
+   "nombre": "pantallas del despacho en escritorio, parte 3",
+   "estado": "SUPERADA",
+   "segundos": 27.561
+  },
+  {
+   "archivo": "screens.spec.ts",
+   "nombre": "portal del cliente en escritorio",
+   "estado": "SUPERADA",
+   "segundos": 7.741
+  },
+  {
+   "archivo": "screens.spec.ts",
+   "nombre": "pantallas del despacho en portátil, parte 1",
+   "estado": "SUPERADA",
+   "segundos": 18.221
+  },
+  {
+   "archivo": "screens.spec.ts",
+   "nombre": "pantallas del despacho en portátil, parte 2",
+   "estado": "SUPERADA",
+   "segundos": 18.299
+  },
+  {
+   "archivo": "screens.spec.ts",
+   "nombre": "pantallas del despacho en portátil, parte 3",
+   "estado": "SUPERADA",
+   "segundos": 18.123
+  },
+  {
+   "archivo": "screens.spec.ts",
+   "nombre": "portal del cliente en portátil",
+   "estado": "SUPERADA",
+   "segundos": 5.599
+  },
+  {
+   "archivo": "screens.spec.ts",
+   "nombre": "pantallas del despacho en tableta, parte 1",
+   "estado": "SUPERADA",
+   "segundos": 18.196
+  },
+  {
+   "archivo": "screens.spec.ts",
+   "nombre": "pantallas del despacho en tableta, parte 2",
+   "estado": "SUPERADA",
+   "segundos": 18.228
+  },
+  {
+   "archivo": "screens.spec.ts",
+   "nombre": "pantallas del despacho en tableta, parte 3",
+   "estado": "SUPERADA",
+   "segundos": 18.168
+  },
+  {
+   "archivo": "screens.spec.ts",
+   "nombre": "portal del cliente en tableta",
+   "estado": "SUPERADA",
+   "segundos": 5.455
+  },
+  {
+   "archivo": "screens.spec.ts",
+   "nombre": "pantallas del despacho en móvil, parte 1",
+   "estado": "SUPERADA",
+   "segundos": 24.742
+  },
+  {
+   "archivo": "screens.spec.ts",
+   "nombre": "pantallas del despacho en móvil, parte 2",
+   "estado": "SUPERADA",
+   "segundos": 24.826
+  },
+  {
+   "archivo": "screens.spec.ts",
+   "nombre": "pantallas del despacho en móvil, parte 3",
+   "estado": "SUPERADA",
+   "segundos": 24.892
+  },
+  {
+   "archivo": "screens.spec.ts",
+   "nombre": "portal del cliente en móvil",
+   "estado": "SUPERADA",
+   "segundos": 7.259
+  }
+ ],
+ "recorrido": [
+  {
+   "n": 1,
+   "name": "Inicio de sesión",
+   "ms": 1004
+  },
+  {
+   "n": 2,
+   "name": "Segundo factor",
+   "ms": 858
+  },
+  {
+   "n": 3,
+   "name": "Panel de inicio",
+   "ms": 17
+  },
+  {
+   "n": 4,
+   "name": "Alta de cliente",
+   "ms": 462
+  },
+  {
+   "n": 5,
+   "name": "Comprobación de conflictos",
+   "ms": 391
+  },
+  {
+   "n": 6,
+   "name": "Apertura del expediente",
+   "ms": 349
+  },
+  {
+   "n": 7,
+   "name": "Partes",
+   "ms": 531
+  },
+  {
+   "n": 8,
+   "name": "Asignación de otro abogado",
+   "ms": 1112
+  },
+  {
+   "n": 9,
+   "name": "Subida de una notificación judicial",
+   "ms": 916
+  },
+  {
+   "n": 10,
+   "name": "Extracción del contenido",
+   "ms": 20,
+   "note": "Lector por reglas de Folio, en el propio equipo"
+  },
+  {
+   "n": 11,
+   "name": "Análisis asistido",
+   "ms": 57,
+   "note": "Modo local, sin proveedor externo"
+  },
+  {
+   "n": 12,
+   "name": "Propuesta de plazo",
+   "ms": 525
+  },
+  {
+   "n": 13,
+   "name": "Confirmación de la fecha por una persona",
+   "ms": 227
+  },
+  {
+   "n": 14,
+   "name": "Resumen del expediente",
+   "ms": 543,
+   "note": "Modo local, sin proveedor externo"
+  },
+  {
+   "n": 15,
+   "name": "Tarea",
+   "ms": 1074
+  },
+  {
+   "n": 16,
+   "name": "Actuación en la bitácora",
+   "ms": 566
+  },
+  {
+   "n": 17,
+   "name": "Agenda",
+   "ms": 427
+  },
+  {
+   "n": 18,
+   "name": "Presupuesto",
+   "ms": 1100
+  },
+  {
+   "n": 19,
+   "name": "Horas y gastos",
+   "ms": 1309
+  },
+  {
+   "n": 20,
+   "name": "Factura de demostración",
+   "ms": 785,
+   "note": "Factura interna. No se remite a la AEAT ni cumple VeriFactu"
+  },
+  {
+   "n": 21,
+   "name": "Cobro",
+   "ms": 144,
+   "note": "Apunte manual, sin pasarela de pago"
+  },
+  {
+   "n": 22,
+   "name": "Compartir un documento con la clienta",
+   "ms": 682
+  },
+  {
+   "n": 23,
+   "name": "Entrada de la clienta en el portal",
+   "ms": 1565,
+   "note": "El correo se guarda en la bandeja de pruebas, sin SMTP real"
+  },
+  {
+   "n": 24,
+   "name": "Consulta de la información compartida",
+   "ms": 1761
+  },
+  {
+   "n": 25,
+   "name": "Aislamiento de la clienta y de otro despacho",
+   "ms": 213
+  },
+  {
+   "n": 26,
+   "name": "Auditoría",
+   "ms": 926
+  },
+  {
+   "n": 27,
+   "name": "Historial completo",
+   "ms": 896
+  }
+ ]
+}

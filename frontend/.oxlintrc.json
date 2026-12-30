@@ -1,0 +1,21 @@
+{
+  "$schema": "./node_modules/oxlint/configuration_schema.json",
+  "plugins": ["typescript", "react", "jsx-a11y", "unicorn", "oxc", "import"],
+  "categories": { "correctness": "error", "suspicious": "warn" },
+  "rules": {
+    "react/rules-of-hooks": "error", "react/exhaustive-deps": "warn", "react/react-in-jsx-scope": "off", "no-debugger": "error", "eqeqeq": ["error", "smart"], "import/no-cycle": "error", "import/no-unassigned-import": "off",
+    "no-unused-vars": ["error", { "argsIgnorePattern": "^_", "varsIgnorePattern": "^_" }],
+    "jsx-a11y/label-has-associated-control": ["error", { "depth": 5 }],
+
+    // Recomendaciones de rendimiento o de estilo. Se dejan a la vista como aviso.
+    "react/set-state-in-effect": "warn", "react/purity": "warn", "react/immutability": "warn", "react/no-did-update-set-state": "warn", "react/exhaustive-effect-dependencies": "warn", "unicorn/consistent-function-scoping": "off",
+
+    // Combobox, menú e interruptor siguen los patrones de WAI-ARIA (APG), que piden justo estos roles, el foco en la primera opción del menú
+    // y tabindex en las zonas con desplazamiento (WCAG 2.1.1). axe lo comprueba en todas las pantallas (e2e/screens.spec.ts).
+    "jsx-a11y/prefer-tag-over-role": "off", "jsx-a11y/no-noninteractive-element-to-interactive-role": "off", "jsx-a11y/no-noninteractive-tabindex": "off", "jsx-a11y/no-autofocus": "off", "jsx-a11y/interactive-supports-focus": "off", "jsx-a11y/role-has-required-aria-props": "off",
+
+    // Arrastrar tareas y tocar fuera del menú son atajos: ambas cosas se hacen también con botones.
+    "jsx-a11y/no-noninteractive-element-interactions": "off", "jsx-a11y/click-events-have-key-events": "off", "jsx-a11y/no-static-element-interactions": "off"
+  },
+  "ignorePatterns": ["dist", "e2e/.results"]
+}

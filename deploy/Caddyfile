@@ -1,0 +1,13 @@
+{
+	admin off
+}
+
+{$SITE_DOMAIN} {
+	reverse_proxy app:8080 {
+		# Caddy reescribe X-Forwarded-For, pero deja pasar estas dos tal como las envíe el cliente.
+		header_up -Forwarded
+		header_up -X-Forwarded-Prefix
+		# Al reiniciar la aplicación, espera unos segundos en vez de devolver un error.
+		lb_try_duration 15s
+	}
+}

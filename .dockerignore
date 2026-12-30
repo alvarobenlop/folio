@@ -1,0 +1,15 @@
+**/node_modules
+**/target
+**/dist
+data
+backend/data
+**/.env*
+**/*.log
+**/*.key
+**/.results
+**/test-results
+**/.shots
+**/e2e
+loadtest
+docs
+.git

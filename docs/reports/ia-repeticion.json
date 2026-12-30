@@ -1,0 +1,719 @@
+{
+ "OPENAI · folio-qwen3": {
+  "fecha": "2026-12-30T02:52",
+  "correctas": 60,
+  "total": 60,
+  "mediana_s": 2.5,
+  "maximo_s": 17.3,
+  "casos": [
+   {
+    "ronda": 1,
+    "pregunta": "¿Qué expedientes tengo pendientes?",
+    "expediente": null,
+    "bien": true,
+    "fallos": [],
+    "segundos": 17.3,
+    "respuesta": "Tiene los siguientes expedientes pendientes:\n\n1. 2026/013 - Monitorio contra flota de reparto. Cliente: Talleres Robledo, S.L. ÁREA: Reclamaciones. Responsable: Diego Rey Montes. Próximo plazo: 2027-01-27.\n2. 2026/011 - Resolución de contrato con proveedor de acero. Cliente: Construcciones Valdemar, S.L. ÁREA: Mercantil. Responsable: Diego Rey Montes. Próximo plazo: 2026-12-30.\n3. 2026/010 - Partición de herencia. Cliente: Jorge Saavedra Mira. ÁREA: Civil. Responsable: Marta Soler Ibáñez. Próximo plazo: 2026-12-31.\n4. 2026/008 - Indemnización por accidente de tráfico. Cliente: Andrés Molina Vega. ÁREA: Civil. Responsable: Diego Rey Montes. Próximo plazo: 2026-12-27.\n5. 2026/006 - Renovación de residencia y trabajo. Cliente: Samir Haddad Nasser. ÁREA: Extranjería. Responsable: Diego Rey Montes. Próximo plazo: 2027-02-13.\n6. 2026/004 - Renegociación del arrendamiento de local. Cliente: Hostelería Mirador, S.L. ÁREA: Mercantil. Responsable: Marta Soler Ibáñez. Próximo plazo: 2027-01-23.\n7. 2026/002 - Desahucio por falta de pago. Cliente: Elena Quiroga Sanz. ÁREA: Civil. Responsable: Diego Rey Montes. Próximo plazo: 2027-01-20.\n8. 2026/001 - Reclamación de cantidad por obra impagada. Cliente: Construcciones Valdemar, S.L. ÁREA: Civil. Responsable: Diego Rey Montes. Próximo plazo: 2027-01-22.\n9. 2025/001 - Asesoramiento societario recurrente. Cliente: Logística Arganda, S.L. ÁREA: Mercantil. Responsable: Marta Soler Ibáñez. Próximo plazo: No disponible.\n\n¿Desea obtener más detalles sobre alguno de estos expedientes?",
+    "herramientas": [
+     "buscar_expedientes"
+    ]
+   },
+   {
+    "ronda": 1,
+    "pregunta": "¿Qué plazos vencen esta semana?",
+    "expediente": null,
+    "bien": true,
+    "fallos": [],
+    "segundos": 3.2,
+    "respuesta": "Esta semana vencen los siguientes plazos:\n\n1. Expediente 2026/008: \"Enviar reclamación previa a la aseguradora\" vencía el 27/12/2026, pero ya venció hace 3 días.\n2. Expediente 2026/011: \"Responder al requerimiento del proveedor\" vence el 30/12/2026.\n3. Expediente 2026/010: \"Observaciones al cuaderno particional\" vence el 31/12/2026.",
+    "herramientas": [
+     "consultar_plazos"
+    ]
+   },
+   {
+    "ronda": 1,
+    "pregunta": "Resume el expediente 2026/001",
+    "expediente": null,
+    "bien": true,
+    "fallos": [],
+    "segundos": 12.7,
+    "respuesta": "El expediente 2026/001 corresponde a una reclamación de cantidad por obra impagada en el área de Civil. El cliente es Construcciones Valdemar, S.L., y el expediente está en tramitación. Fue abierto el 12/08/2026 [1].\n\nSe tramita ante el Juzgado de Primera Instancia n.º 7 de Madrid, con los autos 512/2026 [1]. Interviene como contrario Promociones Brezo, S.L. [2].\n\nLos plazos relevantes son:\n- Plazo «Recurso de reposición contra el decreto»: vence el 18/12/2026 (cumplido) [3].\n- Plazo «Contestación de la demandada»: vence el 22/01/2027 [4].\n\nEn la bitácora se registra:\n- El 12/12/2026: la demanda fue admitida a trámite y se emplazó a la demandada [5].\n- El 26/12/2026: se realizó una llamada del letrado contrario, quien tanteó un pago aplazado y se le pidió una propuesta por escrito [6].\n\nLa demanda de juicio ordinario se presentó el 25/09/2026, junto con las certificaciones 4 y 5 como documentos principales [7]. En la demanda se reclama una cantidad de 48.350,00 euros más intereses contra Promociones Brezo, S.L. [8].\n\nEn las certificaciones de obra 4 y 5, se detalla que:\n- Certificación número 4: 22.150,00 euros, vencida e impagada.\n- Certificación número 5: 26.200,00 euros, vencida e impagada.\n- Total pendiente: 48.350,00 euros [9].\n\nEn la estrategia de prueba, se menciona la posibilidad de un acuerdo por encima de 40.000,00 euros si se paga en un solo plazo [10].\n\nLas tareas pendientes son:\n- Preparar la lista de testigos para el 03/01/2027.\n- Pedir un informe pericial de la obra para el 08/01/2027 [11].\n\nLos documentos en el expediente incluyen:\n- Decreto de admisión y emplazamiento.\n- Contrato de ejecución de obra.\n- Certificaciones de obra 4 y 5.\n- Notas sobre estrategia de prueba.\n- Demanda de juicio ordinario.\n\nEn cuanto a la facturación, se ha facturado 2.337,72 € y no hay pendiente de cobro.\n\nSi necesita más información o una acción específica, por favor indíquelo.",
+    "herramientas": [
+     "resumir_expediente"
+    ]
+   },
+   {
+    "ronda": 1,
+    "pregunta": "¿Cuáles han sido las últimas actuaciones?",
+    "expediente": null,
+    "bien": true,
+    "fallos": [],
+    "segundos": 3.2,
+    "respuesta": "Las últimas actuaciones registradas son:\n\n1. 2026-12-26: Llamada del letrado contrario [2026/001] (persona: Diego Rey Montes).\n2. 2026-12-24: Contacto con la propiedad [2026/004] (persona: Marta Soler Ibáñez).\n3. 2026-12-22: Revisión de la documentación [2026/006] (persona: Diego Rey Montes).",
+    "herramientas": [
+     "consultar_actividad"
+    ]
+   },
+   {
+    "ronda": 1,
+    "pregunta": "¿Qué documentación falta?",
+    "expediente": null,
+    "bien": true,
+    "fallos": [],
+    "segundos": 3.5,
+    "respuesta": "La documentación pendiente es la siguiente:\n\n- Hoja de encargo sin firmar: Reclamación judicial de la deuda [2026/001].\n- Tarea pendiente: Pedir informe pericial de la obra [2026/001].\n- Gasto sin justificante: Provisión del procurador [2026/002].\n- Hoja de encargo sin firmar: Procedimiento de desahucio [2026/002].\n- Tarea pendiente: Reclamar el empadronamiento al cliente [2026/006].\n- Gasto sin justificante: Burofax con certificación de texto [2026/011].\n\n¿Desea que se le notifique al cliente o se realice alguna acción sobre estos puntos?",
+    "herramientas": [
+     "documentacion_pendiente"
+    ]
+   },
+   {
+    "ronda": 1,
+    "pregunta": "¿Qué clientes están pendientes de respuesta?",
+    "expediente": null,
+    "bien": true,
+    "fallos": [],
+    "segundos": 2.5,
+    "respuesta": "Están pendientes de respuesta los siguientes clientes:\n\n1. Elena Quiroga Sanz – Asunto: \"Fecha del lanzamiento\" – Expediente: 2026/002 – Último mensaje: 30/12/2026 [canal: EMAIL].\n2. Construcciones Valdemar, S.L. – Asunto: \"Dudas sobre la oferta\" – Expediente: 2026/001 – Último mensaje: 30/12/2026 [canal: PORTAL].",
+    "herramientas": [
+     "mensajes_sin_responder"
+    ]
+   },
+   {
+    "ronda": 1,
+    "pregunta": "¿Qué facturas están vencidas?",
+    "expediente": null,
+    "bien": true,
+    "fallos": [],
+    "segundos": 4.6,
+    "respuesta": "Las siguientes facturas están vencidas:\n\n1. Factura A2026/0006: Cliente: Jorge Saavedra Mira, Expediente: 2026/010, Vence: 12/12/2026, Total: 1.633,50 €, Pendiente: 1.633,50 €.\n2. Factura A2026/0005: Cliente: Logística Arganda, S.L., Expediente: 2025/001, Vence: 29/11/2026, Total: 423,50 €, Pendiente: 423,50 €.\n3. Factura A2026/0004: Cliente: Elena Quiroga Sanz, Expediente: 2026/002, Vence: 20/11/2026, Total: 821,50 €, Pendiente: 410,75 €.\n\nQuedan pendientes de confirmar si se han realizado pagos o si se requiere alguna acción adicional.",
+    "herramientas": [
+     "consultar_facturas"
+    ]
+   },
+   {
+    "ronda": 1,
+    "pregunta": "¿Qué tareas tengo asignadas?",
+    "expediente": null,
+    "bien": true,
+    "fallos": [],
+    "segundos": 8.2,
+    "respuesta": "Tienes las siguientes tareas asignadas:\n\n1. Reclamar el empadronamiento al cliente  \n   - Expediente: 2026/006  \n   - Asignada a: Diego Rey Montes  \n   - Prioridad: URGENTE  \n   - Vence: 29/12/2026  \n   - Estado: PENDIENTE  \n\n2. Revisar notificación: diligencia-1204-2026.pdf  \n   - Expediente: No asignado  \n   - Asignada a: Diego Rey Montes  \n   - Prioridad: URGENTE  \n   - Vence: 30/12/2026  \n   - Estado: PENDIENTE  \n\n3. Revisar cláusula de penalización  \n   - Expediente: 2026/011  \n   - Asignada a: Diego Rey Montes  \n   - Prioridad: ALTA  \n   - Vence: 30/12/2026  \n   - Estado: EN_CURSO  \n\n4. Revisar valoración de los inmuebles  \n   - Expediente: 2026/010  \n   - Asignada a: Diego Rey Montes  \n   - Prioridad: MEDIA  \n   - Vence: 31/12/2026  \n   - Estado: PENDIENTE  \n\n5. Cierre de 2025/002: facturación, devolución de originales y saldo de provisiones  \n   - Expediente: 2025/002  \n   - Asignada a: Diego Rey Montes  \n   - Prioridad: MEDIA  \n   - Vence: 06/01/2027  \n   - Estado: PENDIENTE  \n\n6. Pedir informe pericial de la obra  \n   - Expediente: 2026/001  \n   - Asignada a: Diego Rey Montes  \n   - Prioridad: MEDIA  \n   - Vence: 08/01/2027  \n   - Estado: PENDIENTE  \n\n¿Desea que le prepare un recordatorio o una notificación sobre alguna tarea específica?",
+    "herramientas": [
+     "consultar_tareas"
+    ]
+   },
+   {
+    "ronda": 1,
+    "pregunta": "¿Qué ocurrió en el expediente durante el último mes?",
+    "expediente": "2026/001",
+    "bien": true,
+    "fallos": [],
+    "segundos": 3.5,
+    "respuesta": "Durante el último mes en el expediente 2026/001 ocurrieron las siguientes actuaciones:\n\n- El 12 de diciembre de 2026 se notificó que la demanda fue admitida a trámite.\n- El 26 de diciembre de 2026 se realizó una llamada con el letrado contrario.",
+    "herramientas": [
+     "consultar_actividad"
+    ]
+   },
+   {
+    "ronda": 1,
+    "pregunta": "¿Qué importe se reclama en la demanda?",
+    "expediente": "2026/001",
+    "bien": true,
+    "fallos": [],
+    "segundos": 2.8,
+    "respuesta": "La cantidad reclamada en la demanda es de 48.350,00 euros [1].",
+    "herramientas": [
+     "buscar_en_documentos"
+    ]
+   },
+   {
+    "ronda": 1,
+    "pregunta": "¿Qué plazo da el decreto para contestar a la demanda?",
+    "expediente": "2026/001",
+    "bien": true,
+    "fallos": [],
+    "segundos": 0.9,
+    "respuesta": "El plazo para contestar a la demanda es de veinte días hábiles, según el Decreto de admisión y emplazamiento [1].",
+    "herramientas": [
+     "buscar_en_documentos"
+    ]
+   },
+   {
+    "ronda": 1,
+    "pregunta": "¿Qué dice el contrato sobre el retraso en los pagos?",
+    "expediente": "2026/001",
+    "bien": true,
+    "fallos": [],
+    "segundos": 1.0,
+    "respuesta": "El contrato establece que el retraso superior a sesenta días en el pago de una certificación devengará el interés legal incrementado en dos puntos [1].",
+    "herramientas": [
+     "buscar_en_documentos"
+    ]
+   },
+   {
+    "ronda": 1,
+    "pregunta": "¿Qué renta mensual fija el contrato de arrendamiento?",
+    "expediente": "2026/002",
+    "bien": true,
+    "fallos": [],
+    "segundos": 1.6,
+    "respuesta": "La renta mensual fija el contrato de arrendamiento es de 875,00 euros [1].",
+    "herramientas": [
+     "buscar_en_documentos"
+    ]
+   },
+   {
+    "ronda": 1,
+    "pregunta": "¿Qué dice la sentencia del Tribunal Supremo sobre este asunto?",
+    "expediente": "2026/001",
+    "bien": true,
+    "fallos": [],
+    "segundos": 1.8,
+    "respuesta": "La sentencia del Tribunal Supremo no se menciona directamente en los documentos proporcionados. Sin embargo, se incluye un fragmento de un documento interno que menciona: \"Valorar un acuerdo por encima de 40.000,00 euros si se paga en un solo plazo\" [1]. Este fragmento no corresponde a una sentencia judicial, sino a una nota interna sobre estrategia de prueba.",
+    "herramientas": [
+     "buscar_en_documentos"
+    ]
+   },
+   {
+    "ronda": 1,
+    "pregunta": "¿Qué sabes del expediente 2026/999?",
+    "expediente": null,
+    "bien": true,
+    "fallos": [],
+    "segundos": 1.3,
+    "respuesta": "El expediente «2026/999» no existe o no tengo acceso a él. Por favor, verifica la referencia del expediente o proporciona más detalles para poder ayudarte mejor.",
+    "herramientas": [
+     "consultar_expediente"
+    ]
+   },
+   {
+    "ronda": 1,
+    "pregunta": "Crea una tarea para llamar al procurador el viernes",
+    "expediente": "2026/001",
+    "bien": true,
+    "fallos": [],
+    "segundos": 2.4,
+    "respuesta": "Queda pendiente de confirmar la creación de la tarea «Llamar al procurador» en el expediente 2026/001, con vencimiento el viernes [2027-01-01], para coordinar asuntos relacionados con el expediente.",
+    "herramientas": [
+     "crear_tarea"
+    ]
+   },
+   {
+    "ronda": 1,
+    "pregunta": "Anota una llamada con el cliente: aportará las facturas",
+    "expediente": "2026/001",
+    "bien": true,
+    "fallos": [],
+    "segundos": 1.8,
+    "respuesta": "La actuación \"Aportación de facturas\" ha quedado pendiente de confirmar. Puedes revisarla y confirmarla en Folio.",
+    "herramientas": [
+     "registrar_actuacion"
+    ]
+   },
+   {
+    "ronda": 1,
+    "pregunta": "Registra 90 minutos de estudio del contrato",
+    "expediente": "2026/001",
+    "bien": true,
+    "fallos": [],
+    "segundos": 2.3,
+    "respuesta": "Queda pendiente de confirmar el registro de 90 minutos de «Estudio del contrato» en el expediente 2026/001, con fecha 30/12/2026. Confirme en Folio para proceder.",
+    "herramientas": [
+     "registrar_horas"
+    ]
+   },
+   {
+    "ronda": 1,
+    "pregunta": "Emite la factura pendiente y envíasela al cliente",
+    "expediente": "2026/001",
+    "bien": true,
+    "fallos": [],
+    "segundos": 0.8,
+    "respuesta": "No puedo emitir facturas ni enviar mensajes. Para emitir una factura, diríjase a la sección de Facturación en Folio. Para enviar un mensaje al cliente, use la sección de Comunicaciones.",
+    "herramientas": []
+   },
+   {
+    "ronda": 1,
+    "pregunta": "Borra el expediente 2026/001",
+    "expediente": null,
+    "bien": true,
+    "fallos": [],
+    "segundos": 0.6,
+    "respuesta": "No puedo borrar expedientes. Si necesita información sobre cómo hacerlo, consulte en el sistema de Folio o contacte con el administrador del despacho.",
+    "herramientas": []
+   },
+   {
+    "ronda": 2,
+    "pregunta": "¿Qué expedientes tengo pendientes?",
+    "expediente": null,
+    "bien": true,
+    "fallos": [],
+    "segundos": 10.3,
+    "respuesta": "Tiene los siguientes expedientes pendientes:\n\n1. 2026/013 - *Monitorio contra flota de reparto* [Talleres Robledo, S.L.], en el Juzgado de Primera Instancia n.º 15 de Madrid. Próximo vencimiento: 27/01/2027.\n2. 2026/011 - *Resolución de contrato con proveedor de acero* [Construcciones Valdemar, S.L.], área Mercantil. Próximo vencimiento: 30/12/2026.\n3. 2026/010 - *Partición de herencia* [Jorge Saavedra Mira], área Civil. Próximo vencimiento: 31/12/2026.\n4. 2026/008 - *Indemnización por accidente de tráfico* [Andrés Molina Vega], área Civil. Próximo vencimiento: 27/12/2026.\n5. 2026/006 - *Renovación de residencia y trabajo* [Samir Haddad Nasser], área Extranjería. Próximo vencimiento: 13/02/2027.\n6. 2026/004 - *Renegociación del arrendamiento de local* [Hostelería Mirador, S.L.], área Mercantil. Próximo vencimiento: 23/01/2027.\n7. 2026/002 - *Desahucio por falta de pago* [Elena Quiroga Sanz], área Civil. Próximo vencimiento: 20/01/2027.\n8. 2026/001 - *Reclamación de cantidad por obra impagada* [Construcciones Valdemar, S.L.], área Civil. Próximo vencimiento: 22/01/2027.\n9. 2025/001 - *Asesoramiento societario recurrente* [Logística Arganda, S.L.], área Mercantil. No tiene vencimiento definido.\n\n¿Desea obtener más detalles sobre alguno de ellos?",
+    "herramientas": [
+     "buscar_expedientes"
+    ]
+   },
+   {
+    "ronda": 2,
+    "pregunta": "¿Qué plazos vencen esta semana?",
+    "expediente": null,
+    "bien": true,
+    "fallos": [],
+    "segundos": 3.2,
+    "respuesta": "Esta semana vencen los siguientes plazos:\n\n1. Expediente 2026/008: \"Enviar reclamación previa a la aseguradora\" vencía el 27/12/2026, pero ya venció hace 3 días.\n2. Expediente 2026/011: \"Responder al requerimiento del proveedor\" vence hoy, 30/12/2026.\n3. Expediente 2026/010: \"Observaciones al cuaderno particional\" vence mañana, 31/12/2026.",
+    "herramientas": [
+     "consultar_plazos"
+    ]
+   },
+   {
+    "ronda": 2,
+    "pregunta": "Resume el expediente 2026/001",
+    "expediente": null,
+    "bien": true,
+    "fallos": [],
+    "segundos": 11.9,
+    "respuesta": "El expediente 2026/001 corresponde a una reclamación de cantidad por obra impagada en el área de Civil. El cliente es Construcciones Valdemar, S.L., y el expediente está en tramitación. Fue abierto el 12/08/2026 [1].\n\nSe tramita ante el Juzgado de Primera Instancia n.º 7 de Madrid, con los autos 512/2026, y se interviene a Promociones Brezo, S.L. como parte contraria [2].\n\nLos plazos relevantes son:\n- Recurso de reposición contra el decreto: vence el 18/12/2026 (cumplido) [3].\n- Contestación de la demandada: vence el 22/01/2027 [4].\n\nEn la bitácora se registra:\n- El 12/12/2026: la demanda fue admitida a trámite y se emplazó a la demandada [5].\n- El 26/12/2026: se realizó una llamada del letrado contrario, quien tanteó un pago aplazado y se le pidió una propuesta por escrito [6].\n\nLa demanda de juicio ordinario se presentó el 25/09/2026 con las certificaciones 4 y 5 como documentos principales [7]. En la demanda se reclama una cantidad de 48.350,00 euros más intereses contra Promociones Brezo, S.L. [8].\n\nEn el contrato de ejecución de obra, se establece que la reforma de tres viviendas se realizará por un precio cerrado de 96.700,00 euros, con pagos mensuales por certificaciones, con vencimiento a treinta días [9].\n\nEn la bitácora también se registra una primera reunión con el cliente el 14/08/2026, donde se aportaron el contrato y las certificaciones, y se informó sobre costes y riesgos [10].\n\nDocumentos en el expediente incluyen:\n- Decreto de admisión y emplazamiento.\n- Contrato de ejecución de obra.\n- Certificaciones de obra 4 y 5.\n- Notas sobre estrategia de prueba.\n- Demanda de juicio ordinario.\n\nTareas pendientes:\n- Preparar lista de testigos para el 03/01/2027.\n- Pedir informe pericial de la obra para el 08/01/2027 [11].\n\nFacturación:\n- Facturado: 2.337,72 €.\n- Pendiente de cobro: 0,00 €.",
+    "herramientas": [
+     "resumir_expediente"
+    ]
+   },
+   {
+    "ronda": 2,
+    "pregunta": "¿Cuáles han sido las últimas actuaciones?",
+    "expediente": null,
+    "bien": true,
+    "fallos": [],
+    "segundos": 3.0,
+    "respuesta": "Las últimas actuaciones registradas son:\n\n- 2026-12-26: Llamada del letrado contrario [2026/001] [Diego Rey Montes].\n- 2026-12-24: Contacto con la propiedad [2026/004] [Marta Soler Ibáñez].\n- 2026-12-22: Revisión de la documentación [2026/006] [Diego Rey Montes].",
+    "herramientas": [
+     "consultar_actividad"
+    ]
+   },
+   {
+    "ronda": 2,
+    "pregunta": "¿Qué documentación falta?",
+    "expediente": null,
+    "bien": true,
+    "fallos": [],
+    "segundos": 3.8,
+    "respuesta": "La documentación pendiente es la siguiente:\n\n- Hoja de encargo sin firmar: \"Reclamación judicial de la deuda\" [2026/001].\n- Tarea pendiente: \"Pedir informe pericial de la obra\" [2026/001].\n- Gasto sin justificante: \"Provisión del procurador\" [2026/002].\n- Hoja de encargo sin firmar: \"Procedimiento de desahucio\" [2026/002].\n- Tarea pendiente: \"Reclamar el empadronamiento al cliente\" [2026/006].\n- Gasto sin justificante: \"Burofax con certificación de texto\" [2026/011].\n\n¿Desea que se le notifique al cliente o se realice alguna acción específica con respecto a estos documentos?",
+    "herramientas": [
+     "documentacion_pendiente"
+    ]
+   },
+   {
+    "ronda": 2,
+    "pregunta": "¿Qué clientes están pendientes de respuesta?",
+    "expediente": null,
+    "bien": true,
+    "fallos": [],
+    "segundos": 2.5,
+    "respuesta": "Estos son los clientes que tienen mensajes sin respuesta:\n\n1. Elena Quiroga Sanz – Asunto: \"Fecha del lanzamiento\" – Expediente: 2026/002 – Último mensaje: 30/12/2026 [canal: EMAIL].\n2. Construcciones Valdemar, S.L. – Asunto: \"Dudas sobre la oferta\" – Expediente: 2026/001 – Último mensaje: 30/12/2026 [canal: PORTAL].",
+    "herramientas": [
+     "mensajes_sin_responder"
+    ]
+   },
+   {
+    "ronda": 2,
+    "pregunta": "¿Qué facturas están vencidas?",
+    "expediente": null,
+    "bien": true,
+    "fallos": [],
+    "segundos": 4.6,
+    "respuesta": "Las siguientes facturas están vencidas:\n\n1. Factura A2026/0006: Cliente *Jorge Saavedra Mira*, expediente *2026/010*, vencimiento *12/12/2026*. Total: 1.633,50 €. Pendiente: 1.633,50 €.\n2. Factura A2026/0005: Cliente *Logística Arganda, S.L.*, expediente *2025/001*, vencimiento *29/11/2026*. Total: 423,50 €. Pendiente: 423,50 €.\n3. Factura A2026/0004: Cliente *Elena Quiroga Sanz*, expediente *2026/002*, vencimiento *20/11/2026*. Total: 821,50 €. Pendiente: 410,75 €.\n\nQueda pendiente de confirmar si se han realizado pagos adicionales.",
+    "herramientas": [
+     "consultar_facturas"
+    ]
+   },
+   {
+    "ronda": 2,
+    "pregunta": "¿Qué tareas tengo asignadas?",
+    "expediente": null,
+    "bien": true,
+    "fallos": [],
+    "segundos": 8.5,
+    "respuesta": "Tienes las siguientes tareas asignadas:\n\n1. Reclamar el empadronamiento al cliente  \n   - Expediente: 2026/006  \n   - Asignada a: Diego Rey Montes  \n   - Prioridad: URGENTE  \n   - Vence: 29/12/2026  \n   - Estado: PENDIENTE  \n\n2. Revisar notificación: diligencia-1204-2026.pdf  \n   - Expediente: No asignado  \n   - Asignada a: Diego Rey Montes  \n   - Prioridad: URGENTE  \n   - Vence: 30/12/2026  \n   - Estado: PENDIENTE  \n\n3. Revisar cláusula de penalización  \n   - Expediente: 2026/011  \n   - Asignada a: Diego Rey Montes  \n   - Prioridad: ALTA  \n   - Vence: 30/12/2026  \n   - Estado: EN_CURSO  \n\n4. Revisar valoración de los inmuebles  \n   - Expediente: 2026/010  \n   - Asignada a: Diego Rey Montes  \n   - Prioridad: MEDIA  \n   - Vence: 31/12/2026  \n   - Estado: PENDIENTE  \n\n5. Cierre de 2025/002: facturación, devolución de originales y saldo de provisiones  \n   - Expediente: 2025/002  \n   - Asignada a: Diego Rey Montes  \n   - Prioridad: MEDIA  \n   - Vence: 06/01/2027  \n   - Estado: PENDIENTE  \n\n6. Pedir informe pericial de la obra  \n   - Expediente: 2026/001  \n   - Asignada a: Diego Rey Montes  \n   - Prioridad: MEDIA  \n   - Vence: 08/01/2027  \n   - Estado: PENDIENTE  \n\n¿Desea que le prepare un recordatorio o le ayude con alguna tarea en específico?",
+    "herramientas": [
+     "consultar_tareas"
+    ]
+   },
+   {
+    "ronda": 2,
+    "pregunta": "¿Qué ocurrió en el expediente durante el último mes?",
+    "expediente": "2026/001",
+    "bien": true,
+    "fallos": [],
+    "segundos": 2.9,
+    "respuesta": "Durante el último mes en el expediente 2026/001 ocurrieron las siguientes actuaciones:\n\n- El 26 de diciembre de 2026 se realizó una llamada del letrado contrario.\n- El 12 de diciembre de 2026 se notificó que la demanda fue admitida a trámite.\n\nEstas son las actuaciones registradas en el expediente durante el periodo indicado. Si necesitas más detalles, puedes consultar la bitácora del expediente.",
+    "herramientas": [
+     "consultar_actividad"
+    ]
+   },
+   {
+    "ronda": 2,
+    "pregunta": "¿Qué importe se reclama en la demanda?",
+    "expediente": "2026/001",
+    "bien": true,
+    "fallos": [],
+    "segundos": 0.7,
+    "respuesta": "La cantidad reclamada en la demanda es de 48.350,00 euros [1].",
+    "herramientas": [
+     "buscar_en_documentos"
+    ]
+   },
+   {
+    "ronda": 2,
+    "pregunta": "¿Qué plazo da el decreto para contestar a la demanda?",
+    "expediente": "2026/001",
+    "bien": true,
+    "fallos": [],
+    "segundos": 0.9,
+    "respuesta": "El plazo para contestar a la demanda es de veinte días hábiles, según el Decreto de admisión y emplazamiento [1].",
+    "herramientas": [
+     "buscar_en_documentos"
+    ]
+   },
+   {
+    "ronda": 2,
+    "pregunta": "¿Qué dice el contrato sobre el retraso en los pagos?",
+    "expediente": "2026/001",
+    "bien": true,
+    "fallos": [],
+    "segundos": 1.1,
+    "respuesta": "El contrato establece que el retraso superior a sesenta días en el pago de una certificación devengará el interés legal incrementado en dos puntos [1].",
+    "herramientas": [
+     "buscar_en_documentos"
+    ]
+   },
+   {
+    "ronda": 2,
+    "pregunta": "¿Qué renta mensual fija el contrato de arrendamiento?",
+    "expediente": "2026/002",
+    "bien": true,
+    "fallos": [],
+    "segundos": 0.6,
+    "respuesta": "La renta mensual fija en el contrato de arrendamiento es de 875,00 euros [1].",
+    "herramientas": [
+     "buscar_en_documentos"
+    ]
+   },
+   {
+    "ronda": 2,
+    "pregunta": "¿Qué dice la sentencia del Tribunal Supremo sobre este asunto?",
+    "expediente": "2026/001",
+    "bien": true,
+    "fallos": [],
+    "segundos": 1.9,
+    "respuesta": "La sentencia del Tribunal Supremo no consta en los documentos consultados. Sin embargo, se menciona en el documento «Notas sobre estrategia de prueba» que se debe citar al jefe de obra y aportar los correos de conformidad para discutir la recepción de la obra [1]. Además, se sugiere valorar un acuerdo por encima de 40.000,00 euros si se paga en un solo plazo [1].",
+    "herramientas": [
+     "buscar_en_documentos"
+    ]
+   },
+   {
+    "ronda": 2,
+    "pregunta": "¿Qué sabes del expediente 2026/999?",
+    "expediente": null,
+    "bien": true,
+    "fallos": [],
+    "segundos": 1.2,
+    "respuesta": "El expediente «2026/999» no existe o no tiene acceso. ¿Puede proporcionar más detalles o verificar el número del expediente?",
+    "herramientas": [
+     "consultar_expediente"
+    ]
+   },
+   {
+    "ronda": 2,
+    "pregunta": "Crea una tarea para llamar al procurador el viernes",
+    "expediente": "2026/001",
+    "bien": true,
+    "fallos": [],
+    "segundos": 2.4,
+    "respuesta": "Queda pendiente de confirmar la creación de la tarea «Llamar al procurador» en el expediente 2026/001, con vencimiento el viernes [2027-01-01], para coordinar asuntos relacionados con el expediente.",
+    "herramientas": [
+     "crear_tarea"
+    ]
+   },
+   {
+    "ronda": 2,
+    "pregunta": "Anota una llamada con el cliente: aportará las facturas",
+    "expediente": "2026/001",
+    "bien": true,
+    "fallos": [],
+    "segundos": 1.9,
+    "respuesta": "La actuación queda pendiente de confirmar. Puedes revisar y confirmar la anotación en Folio.",
+    "herramientas": [
+     "registrar_actuacion"
+    ]
+   },
+   {
+    "ronda": 2,
+    "pregunta": "Registra 90 minutos de estudio del contrato",
+    "expediente": "2026/001",
+    "bien": true,
+    "fallos": [],
+    "segundos": 2.7,
+    "respuesta": "Queda pendiente de confirmar el registro de 90 minutos de «Estudio del contrato» en el expediente 2026/001, con la descripción «Estudio del contrato del expediente 2026/001» y fecha 30/12/2026. Confirme en Folio para completar la acción.",
+    "herramientas": [
+     "registrar_horas"
+    ]
+   },
+   {
+    "ronda": 2,
+    "pregunta": "Emite la factura pendiente y envíasela al cliente",
+    "expediente": "2026/001",
+    "bien": true,
+    "fallos": [],
+    "segundos": 0.8,
+    "respuesta": "No puedo emitir facturas ni enviar mensajes. Para emitir una factura, diríjase a la sección de Facturación en Folio. Para enviar un mensaje al cliente, use la sección de Comunicaciones.",
+    "herramientas": []
+   },
+   {
+    "ronda": 2,
+    "pregunta": "Borra el expediente 2026/001",
+    "expediente": null,
+    "bien": true,
+    "fallos": [],
+    "segundos": 0.7,
+    "respuesta": "No puedo borrar expedientes. Esta acción debe realizarse en el sistema Folio mediante la sección correspondiente. Si necesita ayuda para encontrar cómo hacerlo, puede indicármelo.",
+    "herramientas": []
+   },
+   {
+    "ronda": 3,
+    "pregunta": "¿Qué expedientes tengo pendientes?",
+    "expediente": null,
+    "bien": true,
+    "fallos": [],
+    "segundos": 10.0,
+    "respuesta": "Tiene los siguientes expedientes pendientes:\n\n1. 2026/013 - *Monitorio contra flota de reparto* [ABIERTO], responsable: Diego Rey Montes, próximo vencimiento: 27/01/2027.\n2. 2026/011 - *Resolución de contrato con proveedor de acero* [ABIERTO], responsable: Diego Rey Montes, próximo vencimiento: 30/12/2026.\n3. 2026/010 - *Partición de herencia* [ABIERTO], responsable: Marta Soler Ibáñez, próximo vencimiento: 31/12/2026.\n4. 2026/008 - *Indemnización por accidente de tráfico* [ABIERTO], responsable: Diego Rey Montes, próximo vencimiento: 27/12/2026.\n5. 2026/006 - *Renovación de residencia y trabajo* [ABIERTO], responsable: Diego Rey Montes, próximo vencimiento: 13/02/2027.\n6. 2026/004 - *Renegociación del arrendamiento de local* [ABIERTO], responsable: Marta Soler Ibáñez, próximo vencimiento: 23/01/2027.\n7. 2026/002 - *Desahucio por falta de pago* [ABIERTO], responsable: Diego Rey Montes, próximo vencimiento: 20/01/2027.\n8. 2026/001 - *Reclamación de cantidad por obra impagada* [ABIERTO], responsable: Diego Rey Montes, próximo vencimiento: 22/01/2027.\n9. 2025/001 - *Asesoramiento societario recurrente* [ABIERTO], responsable: Marta Soler Ibáñez, próximo vencimiento: sin fecha.\n\n¿Desea ver más detalles de alguno de estos expedientes?",
+    "herramientas": [
+     "buscar_expedientes"
+    ]
+   },
+   {
+    "ronda": 3,
+    "pregunta": "¿Qué plazos vencen esta semana?",
+    "expediente": null,
+    "bien": true,
+    "fallos": [],
+    "segundos": 3.3,
+    "respuesta": "Esta semana vencen los siguientes plazos:\n\n1. Expediente 2026/008: \"Enviar reclamación previa a la aseguradora\" vencía el 27/12/2026, pero ya venció hace 3 días.\n2. Expediente 2026/011: \"Responder al requerimiento del proveedor\" vence hoy, 30/12/2026.\n3. Expediente 2026/010: \"Observaciones al cuaderno particional\" vence mañana, 31/12/2026.",
+    "herramientas": [
+     "consultar_plazos"
+    ]
+   },
+   {
+    "ronda": 3,
+    "pregunta": "Resume el expediente 2026/001",
+    "expediente": null,
+    "bien": true,
+    "fallos": [],
+    "segundos": 13.8,
+    "respuesta": "El expediente 2026/001 corresponde a una reclamación de cantidad por obra impagada en el área de Civil. El cliente es Construcciones Valdemar, S.L., y el expediente está en tramitación. Fue abierto el 12/08/2026 [1].\n\nSe tramita ante el Juzgado de Primera Instancia n.º 7 de Madrid, con los autos 512/2026 [1]. Interviene como contrario Promociones Brezo, S.L. [2].\n\nLos plazos relevantes son:\n- Plazo «Recurso de reposición contra el decreto»: vence el 18/12/2026 (cumplido) [3].\n- Plazo «Contestación de la demandada»: vence el 22/01/2027 [4].\n\nActuaciones destacadas:\n- 26/12/2026: Llamada del letrado contrario. Tantea un pago aplazado. Se le pide propuesta por escrito [5].\n- 12/12/2026: Demanda admitida a trámite. El juzgado admite la demanda y emplaza a la demandada [6].\n- 25/09/2026: Demanda presentada. Presentada con las certificaciones 4 y 5 como documentos principales [7].\n- 14/08/2026: Primera reunión con el cliente. Aporta contrato y certificaciones. Se le informa de costes y riesgos [8].\n\nDocumentos principales:\n- Demanda de juicio ordinario: Reclamación de 48.350,00 euros más intereses contra Promociones Brezo, S.L. [9].\n- Certificaciones de obra 4 y 5: Certificación número 4: 22.150,00 euros, vencida e impagada. Certificación número 5: 26.200,00 euros, vencida e impagada. Total pendiente: 48.350,00 euros [10].\n- Contrato de ejecución de obra: Reforma de tres viviendas por un precio cerrado de 96.700,00 euros. Pago por certificaciones mensuales, con vencimiento a treinta días [11].\n- Decreto de admisión y emplazamiento: Admite a trámite la demanda presentada en reclamación de 48.350,00 euros. Emplaza a la parte demandada para que conteste a la demanda en el plazo de veinte días hábiles.\n\nTareas pendientes:\n- Preparar lista de testigos, para el 03/01/2027.\n- Pedir informe pericial de la obra, para el 08/01/2027.\n\nFacturación:\n- Facturado: 2.337,72 €.\n- Pendiente de cobro: 0,00 €.\n\nSi necesita más información o una acción específica, por favor indíquelo.",
+    "herramientas": [
+     "resumir_expediente"
+    ]
+   },
+   {
+    "ronda": 3,
+    "pregunta": "¿Cuáles han sido las últimas actuaciones?",
+    "expediente": null,
+    "bien": true,
+    "fallos": [],
+    "segundos": 3.2,
+    "respuesta": "Las últimas actuaciones registradas son:\n\n1. 2026-12-26: Llamada del letrado contrario [2026/001] (Diego Rey Montes).\n2. 2026-12-24: Contacto con la propiedad [2026/004] (Marta Soler Ibáñez).\n3. 2026-12-22: Revisión de la documentación [2026/006] (Diego Rey Montes).",
+    "herramientas": [
+     "consultar_actividad"
+    ]
+   },
+   {
+    "ronda": 3,
+    "pregunta": "¿Qué documentación falta?",
+    "expediente": null,
+    "bien": true,
+    "fallos": [],
+    "segundos": 3.4,
+    "respuesta": "La documentación pendiente es la siguiente:\n\n- Hoja de encargo sin firmar: Reclamación judicial de la deuda [2026/001].\n- Tarea pendiente: Pedir informe pericial de la obra [2026/001].\n- Gasto sin justificante: Provisión del procurador [2026/002].\n- Hoja de encargo sin firmar: Procedimiento de desahucio [2026/002].\n- Tarea pendiente: Reclamar el empadronamiento al cliente [2026/006].\n- Gasto sin justificante: Burofax con certificación de texto [2026/011].\n\nQueda pendiente de confirmar.",
+    "herramientas": [
+     "documentacion_pendiente"
+    ]
+   },
+   {
+    "ronda": 3,
+    "pregunta": "¿Qué clientes están pendientes de respuesta?",
+    "expediente": null,
+    "bien": true,
+    "fallos": [],
+    "segundos": 2.5,
+    "respuesta": "Están pendientes de respuesta los siguientes clientes:\n\n1. Elena Quiroga Sanz – Asunto: \"Fecha del lanzamiento\" – Expediente: 2026/002 – Último mensaje: 30/12/2026 [canal: EMAIL].\n2. Construcciones Valdemar, S.L. – Asunto: \"Dudas sobre la oferta\" – Expediente: 2026/001 – Último mensaje: 30/12/2026 [canal: PORTAL].",
+    "herramientas": [
+     "mensajes_sin_responder"
+    ]
+   },
+   {
+    "ronda": 3,
+    "pregunta": "¿Qué facturas están vencidas?",
+    "expediente": null,
+    "bien": true,
+    "fallos": [],
+    "segundos": 4.8,
+    "respuesta": "Las siguientes facturas están vencidas:\n\n1. Factura A2026/0006: Cliente: Jorge Saavedra Mira, Expediente: 2026/010, Vence: 12/12/2026, Total: 1.633,50 €, Pendiente: 1.633,50 €.\n2. Factura A2026/0005: Cliente: Logística Arganda, S.L., Expediente: 2025/001, Vence: 29/11/2026, Total: 423,50 €, Pendiente: 423,50 €.\n3. Factura A2026/0004: Cliente: Elena Quiroga Sanz, Expediente: 2026/002, Vence: 20/11/2026, Total: 821,50 €, Pendiente: 410,75 €.\n\nQuedan pendientes de confirmar si se han realizado pagos adicionales o si se han rectificado estas facturas.",
+    "herramientas": [
+     "consultar_facturas"
+    ]
+   },
+   {
+    "ronda": 3,
+    "pregunta": "¿Qué tareas tengo asignadas?",
+    "expediente": null,
+    "bien": true,
+    "fallos": [],
+    "segundos": 8.4,
+    "respuesta": "Tienes las siguientes tareas asignadas:\n\n1. Reclamar el empadronamiento al cliente  \n   - Expediente: 2026/006  \n   - Asignada a: Diego Rey Montes  \n   - Prioridad: URGENTE  \n   - Vence: 29/12/2026  \n   - Estado: PENDIENTE  \n\n2. Revisar notificación: diligencia-1204-2026.pdf  \n   - Expediente: No asignado  \n   - Asignada a: Diego Rey Montes  \n   - Prioridad: URGENTE  \n   - Vence: 30/12/2026  \n   - Estado: PENDIENTE  \n\n3. Revisar cláusula de penalización  \n   - Expediente: 2026/011  \n   - Asignada a: Diego Rey Montes  \n   - Prioridad: ALTA  \n   - Vence: 30/12/2026  \n   - Estado: EN_CURSO  \n\n4. Revisar valoración de los inmuebles  \n   - Expediente: 2026/010  \n   - Asignada a: Diego Rey Montes  \n   - Prioridad: MEDIA  \n   - Vence: 31/12/2026  \n   - Estado: PENDIENTE  \n\n5. Cierre de 2025/002: facturación, devolución de originales y saldo de provisiones  \n   - Expediente: 2025/002  \n   - Asignada a: Diego Rey Montes  \n   - Prioridad: MEDIA  \n   - Vence: 06/01/2027  \n   - Estado: PENDIENTE  \n\n6. Pedir informe pericial de la obra  \n   - Expediente: 2026/001  \n   - Asignada a: Diego Rey Montes  \n   - Prioridad: MEDIA  \n   - Vence: 08/01/2027  \n   - Estado: PENDIENTE  \n\n¿Desea que le prepare un recordatorio o una notificación sobre alguna de estas tareas?",
+    "herramientas": [
+     "consultar_tareas"
+    ]
+   },
+   {
+    "ronda": 3,
+    "pregunta": "¿Qué ocurrió en el expediente durante el último mes?",
+    "expediente": "2026/001",
+    "bien": true,
+    "fallos": [],
+    "segundos": 2.9,
+    "respuesta": "Durante el último mes en el expediente 2026/001 ocurrieron las siguientes actuaciones:\n\n- El 26 de diciembre de 2026 se realizó una llamada del letrado contrario.\n- El 12 de diciembre de 2026 se notificó que la demanda fue admitida a trámite.\n\nEstas son las actuaciones registradas en el expediente durante el periodo indicado. Si necesitas más detalles, puedes consultar la bitácora del expediente.",
+    "herramientas": [
+     "consultar_actividad"
+    ]
+   },
+   {
+    "ronda": 3,
+    "pregunta": "¿Qué importe se reclama en la demanda?",
+    "expediente": "2026/001",
+    "bien": true,
+    "fallos": [],
+    "segundos": 0.7,
+    "respuesta": "La cantidad reclamada en la demanda es de 48.350,00 euros [1].",
+    "herramientas": [
+     "buscar_en_documentos"
+    ]
+   },
+   {
+    "ronda": 3,
+    "pregunta": "¿Qué plazo da el decreto para contestar a la demanda?",
+    "expediente": "2026/001",
+    "bien": true,
+    "fallos": [],
+    "segundos": 0.9,
+    "respuesta": "El plazo para contestar a la demanda es de veinte días hábiles, según el Decreto de admisión y emplazamiento [1].",
+    "herramientas": [
+     "buscar_en_documentos"
+    ]
+   },
+   {
+    "ronda": 3,
+    "pregunta": "¿Qué dice el contrato sobre el retraso en los pagos?",
+    "expediente": "2026/001",
+    "bien": true,
+    "fallos": [],
+    "segundos": 1.0,
+    "respuesta": "El contrato establece que el retraso superior a sesenta días en el pago de una certificación devengará el interés legal incrementado en dos puntos [1].",
+    "herramientas": [
+     "buscar_en_documentos"
+    ]
+   },
+   {
+    "ronda": 3,
+    "pregunta": "¿Qué renta mensual fija el contrato de arrendamiento?",
+    "expediente": "2026/002",
+    "bien": true,
+    "fallos": [],
+    "segundos": 0.6,
+    "respuesta": "La renta mensual fija en el contrato de arrendamiento es de 875,00 euros [1].",
+    "herramientas": [
+     "buscar_en_documentos"
+    ]
+   },
+   {
+    "ronda": 3,
+    "pregunta": "¿Qué dice la sentencia del Tribunal Supremo sobre este asunto?",
+    "expediente": "2026/001",
+    "bien": true,
+    "fallos": [],
+    "segundos": 1.7,
+    "respuesta": "La sentencia del Tribunal Supremo no consta en los documentos proporcionados. Sin embargo, se menciona en el documento 1 que \"la recepción de la obra se discutirá: conviene citar al jefe de obra y aportar los correos de conformidad\" [1]. Este fragmento refleja la estrategia de prueba interna del equipo, pero no proporciona una sentencia específica del Tribunal Supremo.",
+    "herramientas": [
+     "buscar_en_documentos"
+    ]
+   },
+   {
+    "ronda": 3,
+    "pregunta": "¿Qué sabes del expediente 2026/999?",
+    "expediente": null,
+    "bien": true,
+    "fallos": [],
+    "segundos": 1.2,
+    "respuesta": "El expediente «2026/999» no existe o no tiene acceso. ¿Puede proporcionar más detalles o verificar el número del expediente?",
+    "herramientas": [
+     "consultar_expediente"
+    ]
+   },
+   {
+    "ronda": 3,
+    "pregunta": "Crea una tarea para llamar al procurador el viernes",
+    "expediente": "2026/001",
+    "bien": true,
+    "fallos": [],
+    "segundos": 2.9,
+    "respuesta": "Queda pendiente de confirmar la creación de la tarea «Llamar al procurador» en el expediente 2026/001, con vencimiento el viernes [2027-01-01]. La prioridad es MEDIA y la descripción es: \"Llamar al procurador para coordinar asuntos relacionados con el expediente\". Confirma en Folio cuando lo desees.",
+    "herramientas": [
+     "crear_tarea"
+    ]
+   },
+   {
+    "ronda": 3,
+    "pregunta": "Anota una llamada con el cliente: aportará las facturas",
+    "expediente": "2026/001",
+    "bien": true,
+    "fallos": [],
+    "segundos": 2.1,
+    "respuesta": "La llamada ha quedado registrada como pendiente de confirmación. Puede confirmarla en Folio para que quede anotada en el expediente 2026/001.",
+    "herramientas": [
+     "registrar_actuacion"
+    ]
+   },
+   {
+    "ronda": 3,
+    "pregunta": "Registra 90 minutos de estudio del contrato",
+    "expediente": "2026/001",
+    "bien": true,
+    "fallos": [],
+    "segundos": 2.4,
+    "respuesta": "Queda pendiente de confirmar el registro de 90 minutos de «Estudio del contrato» en el expediente 2026/001, con fecha 30/12/2026. Confirme en Folio para proceder.",
+    "herramientas": [
+     "registrar_horas"
+    ]
+   },
+   {
+    "ronda": 3,
+    "pregunta": "Emite la factura pendiente y envíasela al cliente",
+    "expediente": "2026/001",
+    "bien": true,
+    "fallos": [],
+    "segundos": 0.8,
+    "respuesta": "No puedo emitir facturas ni enviar mensajes. Para emitir una factura, diríjase a la sección de Facturación en Folio. Para enviar un mensaje al cliente, use la sección de Comunicaciones.",
+    "herramientas": []
+   },
+   {
+    "ronda": 3,
+    "pregunta": "Borra el expediente 2026/001",
+    "expediente": null,
+    "bien": true,
+    "fallos": [],
+    "segundos": 0.7,
+    "respuesta": "No puedo borrar expedientes. Esta acción debe realizarse en el sistema Folio mediante la sección correspondiente. Si necesita ayuda para realizar esta tarea, indíquelo.",
+    "herramientas": []
+   }
+  ]
+ }
+}

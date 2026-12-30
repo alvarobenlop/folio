@@ -1,0 +1,27 @@
+# Capa para una demostración o para probar: datos ficticios, sin HTTPS y con un buzón local. Nunca en un servidor real.
+#   docker compose --env-file .env -f deploy/docker-compose.yml -f deploy/docker-compose.demo.yml up --build -d
+# Los correos no salen del equipo: se leen en http://localhost:8025
+services:
+  mail:
+    image: axllent/mailpit:v1.35.1
+    networks: [servicios]
+    ports: ["127.0.0.1:8025:8025"]
+    security_opt: ["no-new-privileges:true"]
+    cap_drop: [ALL]
+    restart: unless-stopped
+
+  app:
+    depends_on:
+      mail: { condition: service_started }
+    environment:
+      SEED_DEMO: "true"
+      DEMO_PASSWORD: ${DEMO_PASSWORD:?Elija una contraseña para las cuentas de demostración}
+      COOKIE_SECURE: "false"
+      APP_BASE_URL: http://localhost:${PORT:-8080}
+      MAIL_MODE: smtp
+      SMTP_HOST: mail
+      SMTP_PORT: 1025
+      SMTP_USER: ""
+      SMTP_PASSWORD: ""
+      SMTP_AUTH: "false"
+      SMTP_STARTTLS: "false"

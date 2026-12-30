@@ -1,0 +1,32 @@
+# Capa para un servidor: HTTPS con certificado automático (Let's Encrypt) delante de la aplicación, que deja de publicar su puerto.
+#   docker compose --env-file .env -f deploy/docker-compose.yml -f deploy/docker-compose.tls.yml up --build -d
+# SITE_DOMAIN debe apuntar a este servidor y los puertos 80 y 443 estar abiertos. Con SITE_DOMAIN=localhost usa un certificado propio, solo para probar.
+services:
+  proxy:
+    image: caddy:2.11.9-alpine
+    depends_on:
+      app: { condition: service_healthy }
+    environment:
+      SITE_DOMAIN: ${SITE_DOMAIN:?Indique el dominio, por ejemplo despacho.example.com}
+    volumes:
+      - ./Caddyfile:/etc/caddy/Caddyfile:ro
+      - caddy:/data
+    networks: [servicios]
+    ports: ["${PROXY_BIND:-0.0.0.0}:80:80", "${PROXY_BIND:-0.0.0.0}:443:443"]
+    security_opt: ["no-new-privileges:true"]
+    cap_drop: [ALL]
+    cap_add: [NET_BIND_SERVICE]
+    read_only: true
+    tmpfs: [/config, /tmp]
+    restart: unless-stopped
+
+  app:
+    ports: !reset []
+    environment:
+      APP_BASE_URL: https://${SITE_DOMAIN}
+      COOKIE_SECURE: "true"
+      # «native» solo atiende a X-Forwarded-For y X-Forwarded-Proto, que Caddy reescribe. «framework» creería también la
+      # cabecera Forwarded, que el cliente puede falsear para ocultar su IP.
+      FORWARD_HEADERS: native
+
+volumes: { caddy: {} }

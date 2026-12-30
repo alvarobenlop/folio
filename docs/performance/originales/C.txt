@@ -1,0 +1,19 @@
+---- Global Information -------------------------------------------------------------|---Total---|-----OK----|----KO----
+> request count                                                                      |    24,934 |    24,928 |         6
+> min response time (ms)                                                             |         1 |         1 |         2
+> max response time (ms)                                                             |       189 |       189 |        12
+> mean response time (ms)                                                            |        19 |        19 |         4
+> response time std deviation (ms)                                                   |        24 |        24 |         3
+> response time 50th percentile (ms)                                                 |        10 |        10 |         3
+> response time 75th percentile (ms)                                                 |        26 |        26 |         3
+> response time 95th percentile (ms)                                                 |        57 |        57 |        12
+> response time 99th percentile (ms)                                                 |       128 |       128 |        12
+> mean throughput (rps)                                                              |     39.58 |     39.57 |      0.01
+---- Response Time Distribution ----------------------------------------------------------------------------------------
+> OK: t < 800 ms                                                                                         24,928 (99.98%)
+> OK: 800 ms <= t < 1200 ms                                                                                   0     (0%)
+> OK: t >= 1200 ms                                                                                            0     (0%)
+> KO                                                                                                          6  (0.02%)
+---- Errors ------------------------------------------------------------------------------------------------------------
+> status.find.is(200), found 429                                                                              6   (100%)
+========================================================================================================================

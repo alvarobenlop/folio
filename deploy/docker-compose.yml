@@ -1,0 +1,107 @@
+# Entorno completo: PostgreSQL, almacén de documentos S3 y antivirus. Configuración segura de serie.
+#   cp .env.example .env   (y rellene los valores)
+#   docker compose --env-file .env -f deploy/docker-compose.yml up --build -d
+# Para una demostración con datos ficticios y sin HTTPS, añada -f deploy/docker-compose.demo.yml
+name: folio
+services:
+  db:
+    image: postgres:17.12
+    environment:
+      # Solo para crear la base: init-db.sh deja al superusuario sin contraseña.
+      POSTGRES_PASSWORD: ${DB_OWNER_PASSWORD:?}
+      DB_OWNER_USER: ${DB_OWNER_USER:?}
+      DB_OWNER_PASSWORD: ${DB_OWNER_PASSWORD:?}
+      DB_APP_USER: ${DB_APP_USER:?}
+      DB_APP_PASSWORD: ${DB_APP_PASSWORD:?}
+    volumes:
+      - db:/var/lib/postgresql/data
+      - ./init-db.sh:/docker-entrypoint-initdb.d/10-roles.sh:ro
+    networks: [datos]
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -h 127.0.0.1 -U $$DB_OWNER_USER -d folio"]
+      interval: 5s
+      retries: 20
+    security_opt: ["no-new-privileges:true"]
+    stop_grace_period: 60s
+    restart: unless-stopped
+
+  # Compatible con S3. MinIO retiró sus imágenes públicas; cualquier otro servicio S3 sirve igual.
+  files:
+    image: rustfs/rustfs:1.1.0
+    environment:
+      RUSTFS_ACCESS_KEY: ${S3_ACCESS_KEY:?}
+      RUSTFS_SECRET_KEY: ${S3_SECRET_KEY:?}
+      RUSTFS_CONSOLE_ENABLE: "false"
+    volumes: [files:/data]
+    networks: [datos]
+    healthcheck:
+      test: ["CMD", "curl", "-fs", "http://127.0.0.1:9000/health/ready"]
+      interval: 5s
+      retries: 20
+    security_opt: ["no-new-privileges:true"]
+    cap_drop: [ALL]
+    restart: unless-stopped
+
+  # Crea el depósito privado si no existe, y termina.
+  bucket:
+    image: rustfs/rustfs:1.1.0
+    depends_on:
+      files: { condition: service_healthy }
+    environment: { K: "${S3_ACCESS_KEY:?}", S: "${S3_SECRET_KEY:?}", U: "http://files:9000/${S3_BUCKET:-folio}", R: "${S3_REGION:-eu-west-1}" }
+    networks: [datos]
+    entrypoint: ["/bin/sh", "-c"]
+    command:
+      - |
+        s3() { printf 'user = "%s:%s"\n' "$$K" "$$S" | curl -K - -fsS -o /dev/null --aws-sigv4 "aws:amz:$$R:s3" "$$@" "$$U"; }
+        s3 -I 2>/dev/null || s3 -X PUT
+    security_opt: ["no-new-privileges:true"]
+    cap_drop: [ALL]
+
+  # Necesita Internet para actualizar sus firmas. La primera vez tarda unos minutos; hasta entonces las subidas se rechazan.
+  clamav:
+    image: clamav/clamav:1.5.5-debian
+    volumes: [clamav:/var/lib/clamav]
+    networks: [servicios]
+    security_opt: ["no-new-privileges:true"]
+    restart: unless-stopped
+
+  app:
+    build: { context: .., dockerfile: deploy/Dockerfile }
+    image: folio:1.0.0
+    depends_on:
+      db: { condition: service_healthy }
+      bucket: { condition: service_completed_successfully }
+    env_file: ../.env
+    # Lo que depende de esta composición manda sobre .env.
+    environment:
+      DB_URL: jdbc:postgresql://db:5432/folio
+      STORAGE_TYPE: s3
+      S3_ENDPOINT: http://files:9000
+      S3_BUCKET: ${S3_BUCKET:-folio}
+      CLAMAV_HOST: clamav
+      CLAMAV_PORT: 3310
+      OCR_COMMAND: tesseract
+      MAIL_OUTBOX: /data/outbox
+      PORT: 8080
+      MANAGEMENT_ADDRESS: 127.0.0.1
+      MANAGEMENT_PORT: 8081
+    volumes: [app:/data, temp:/tmp]
+    networks: [datos, servicios]
+    # Solo local: en un servidor, ponga delante un proxy con TLS.
+    ports: ["127.0.0.1:${PORT:-8080}:8080"]
+    security_opt: ["no-new-privileges:true"]
+    cap_drop: [ALL]
+    # Solo se escribe en /data y en los temporales. Estos van a disco: una subida puede ocupar 200 MB.
+    read_only: true
+    mem_limit: ${APP_MEMORY:-2g}
+    pids_limit: 512
+    # La aplicación termina las peticiones en curso antes de cerrarse.
+    stop_grace_period: 40s
+    restart: unless-stopped
+
+networks:
+  # Sin salida a Internet: la base de datos y los documentos solo hablan con la aplicación.
+  datos: { internal: true }
+  servicios: {}
+
+volumes: { db: {}, files: {}, clamav: {}, app: {}, temp: {} }

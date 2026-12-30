@@ -1,0 +1,23 @@
+node_modules/
+target/
+dist/
+/data/
+/backend/data/
+.env
+.env.*
+!.env.example
+*.key
+*.log
+.idea/
+.vscode/
+.claude/settings.local.json
+playwright-report/
+test-results/
+frontend/e2e/.auth/
+frontend/e2e/.results/
+frontend/e2e/.shots/
+*.tsbuildinfo
+frontend/src/**/_contrato_*
+loadtest/results/
+# Copia de la interfaz para empaquetarla dentro del .jar
+backend/src/main/resources/static/

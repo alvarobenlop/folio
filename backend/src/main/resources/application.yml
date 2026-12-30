@@ -1,0 +1,116 @@
+spring:
+  application.name: folio
+  datasource:
+    url: ${DB_URL:jdbc:postgresql://localhost:5432/folio}
+    username: ${DB_APP_USER:folio_app}
+    password: ${DB_APP_PASSWORD:}
+    hikari:
+      maximum-pool-size: ${DB_POOL_SIZE:20}
+      connection-timeout: 5000
+      leak-detection-threshold: 30000
+      # Compilar cada consulta (JIT) cuesta más que ejecutarla: el buscador pasaba de 50 a 800 ms. La imagen oficial de PostgreSQL lo trae activado.
+      connection-init-sql: set jit = off
+  flyway:
+    url: ${DB_URL:jdbc:postgresql://localhost:5432/folio}
+    user: ${DB_OWNER_USER:folio_owner}
+    password: ${DB_OWNER_PASSWORD:}
+    placeholders:
+      app_user: ${DB_APP_USER:folio_app}
+  jpa:
+    open-in-view: false
+    hibernate.ddl-auto: validate
+    properties:
+      hibernate.jdbc.batch_size: 30
+      hibernate.order_inserts: true
+  servlet.multipart:
+    max-file-size: 200MB
+    max-request-size: 210MB
+  mail:
+    host: ${SMTP_HOST:}
+    port: ${SMTP_PORT:587}
+    username: ${SMTP_USER:}
+    password: ${SMTP_PASSWORD:}
+    properties.mail.smtp:
+      auth: ${SMTP_AUTH:true}
+      # Obligatorio de serie: sin él, un servidor que no ofrezca TLS recibiría la contraseña en claro.
+      starttls.enable: ${SMTP_STARTTLS:true}
+      starttls.required: ${SMTP_STARTTLS:true}
+      connectiontimeout: 5000
+      timeout: 10000
+  threads.virtual.enabled: true
+  web.resources.static-locations: ${FRONTEND_DIST:classpath:/static/}
+  mvc.problemdetails.enabled: false
+  jackson:
+    default-property-inclusion: always
+    # Los booleanos/números omitidos toman su valor neutro; lo obligatorio lo exige Bean Validation.
+    deserialization.fail-on-null-for-primitives: false
+server:
+  port: ${PORT:8080}
+  forward-headers-strategy: ${FORWARD_HEADERS:none}
+  compression:
+    enabled: true
+    mime-types: application/json,text/html,text/css,application/javascript,text/javascript,image/svg+xml
+    min-response-size: 1KB
+  error.include-stacktrace: never
+management:
+  # Puerto de gestión aparte y solo local: las métricas son de plataforma, no de un despacho.
+  server:
+    port: ${MANAGEMENT_PORT:8081}
+    address: ${MANAGEMENT_ADDRESS:127.0.0.1}
+  endpoints.web.exposure.include: health,info,metrics,prometheus
+  endpoint.health:
+    probes.enabled: true
+    # Sin base de datos no se puede atender a nadie: el contenedor o el balanceador deben saberlo.
+    group.readiness.include: readinessState,db
+    show-details: never
+  health.mail.enabled: false
+  # Hay más de 240 rutas; con el tope de serie, 100, las demás se quedaban sin métricas.
+  metrics.web.server.max-uri-tags: 400
+springdoc:
+  api-docs.enabled: ${API_DOCS:false}
+  swagger-ui.enabled: ${API_DOCS:false}
+  # Varios cuerpos se llaman igual (Input): con el nombre completo no se mezclan en el contrato.
+  use-fqn: true
+logging.level:
+  root: INFO
+  es.folio: INFO
+folio:
+  base-url: ${APP_BASE_URL:http://localhost:8080}
+  secret-key: ${APP_SECRET_KEY:}
+  cookie-secure: ${COOKIE_SECURE:true}
+  session-hours: ${SESSION_HOURS:12}
+  session-idle-minutes: ${SESSION_IDLE_MINUTES:120}
+  seed-demo: ${SEED_DEMO:false}
+  rate-limit-per-minute: ${RATE_LIMIT_PER_MINUTE:600}
+  scheduler-enabled: ${SCHEDULER_ENABLED:true}
+  storage:
+    type: ${STORAGE_TYPE:local}
+    path: ${STORAGE_PATH:./data/files}
+    s3-endpoint: ${S3_ENDPOINT:}
+    s3-region: ${S3_REGION:eu-west-1}
+    s3-bucket: ${S3_BUCKET:}
+    s3-access-key: ${S3_ACCESS_KEY:}
+    s3-secret-key: ${S3_SECRET_KEY:}
+  mail:
+    mode: ${MAIL_MODE:demo}
+    from: ${MAIL_FROM:no-reply@folio.example}
+    outbox: ${MAIL_OUTBOX:./data/outbox}
+  clamav:
+    host: ${CLAMAV_HOST:}
+    port: ${CLAMAV_PORT:3310}
+  ocr:
+    # Orden que imprime TSV como tesseract. Varias palabras, separadas por comas.
+    command: ${OCR_COMMAND:tesseract}
+    language: ${OCR_LANG:spa}
+  ai:
+    anthropic-key: ${ANTHROPIC_API_KEY:}
+    anthropic-model: ${ANTHROPIC_MODEL:claude-opus-5-6}
+    openai-key: ${OPENAI_API_KEY:}
+    openai-model: ${OPENAI_MODEL:}
+    openai-embedding-model: ${OPENAI_EMBEDDING_MODEL:text-embedding-3-small}
+    openai-base-url: ${OPENAI_BASE_URL:https://api.openai.com/v1}
+    # Cuánto razona antes de contestar, si el modelo lo admite: none, low, medium o high. Vacío: lo que decida el modelo.
+    openai-reasoning-effort: ${OPENAI_REASONING_EFFORT:}
+    timeout-seconds: ${AI_TIMEOUT_SECONDS:120}
+    # Entrada y salida de un despacho en 24 horas. 0: sin tope.
+    daily-tokens: ${AI_DAILY_TOKENS:2000000}

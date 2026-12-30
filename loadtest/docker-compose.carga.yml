@@ -1,0 +1,10 @@
+# Solo para medir: abre en este equipo las métricas y la base de datos de los contenedores. Nunca en un servidor.
+#   docker compose -p folio-carga --env-file .env -f deploy/docker-compose.yml -f deploy/docker-compose.demo.yml -f loadtest/docker-compose.carga.yml up -d
+services:
+  db:
+    command: ["postgres", "-c", "shared_preload_libraries=pg_stat_statements"]
+    networks: [datos, servicios]
+    ports: ["127.0.0.1:55432:5432"]
+  app:
+    environment: { MANAGEMENT_ADDRESS: 0.0.0.0, RATE_LIMIT_PER_MINUTE: "6000" }
+    ports: ["127.0.0.1:8181:8081"]
